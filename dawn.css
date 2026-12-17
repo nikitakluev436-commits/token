@@ -1,0 +1,13 @@
+#bootScreen{background:linear-gradient(90deg,#041739de,#02172b44 64%,transparent),linear-gradient(0deg,#031e44bd,transparent 65%),url(assets/lobby-harbor-bg.webp) center/cover;align-items:flex-start;gap:0;padding-left:8vw;overflow:hidden}
+#bootScreen .boot-brand{font:clamp(38px,min(8vw,12vh),130px)/.98 Deck,sans-serif;letter-spacing:-.03em;text-shadow:0 .06em #10244e,0 .09em #05132c;transform:skew(-6deg);color:white;text-align:left}
+.boot-brand strong{color:#ffcf39;font-weight:400}
+#bootScreen .boot-caption{color:#a6ffff;font:clamp(13px,1.55vw,26px) Deck,sans-serif;letter-spacing:.12em;margin:3vh 0 5vh}
+#bootScreen .boot-progress{width:min(78vw,520px);overflow:visible;background:#082242;border:3px solid #061736;height:18px;box-shadow:0 1px 0 #fff8;border-radius:22px;position:relative}
+#bootScreen #bootFill{height:100%;background:linear-gradient(white,#6efffd 25%,#00cdd5 78%,#009eaf);border-radius:22px;position:relative;transition:width .24s}
+#bootFill:after{content:'';position:absolute;width:52px;height:52px;background:url(assets/crest.svg) center/contain;right:-25px;top:50%;animation:roll 6s linear infinite}
+@keyframes roll{to{transform:translateY(-50%) rotate(360deg)}from{transform:translateY(-50%)}}
+#bootScreen .boot-status{font:clamp(15px,1.4vw,22px) Deck,sans-serif;margin-top:20px;color:white}
+#bootScreen.done *{animation-play-state:paused}
+#bootScreen.done #bootFill:after{animation:none}
+#rideCar,#navR{position:fixed;left:50%;transform:translateX(-50%);top:21%;padding:10px 18px;background:#10204dee;border:2px solid #ffb332;color:#fff;font:18px Deck,sans-serif;border-radius:15px;z-index:29}
+#navR{top:9%;border-color:#50fdff;pointer-events:none}

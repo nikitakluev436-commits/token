@@ -1,0 +1,10 @@
+#mayhemBar{position:fixed;bottom:14%;left:12px;display:flex;gap:5px;flex-wrap:wrap;max-width:45vw;z-index:19}
+#mayhemBar:empty{display:none}
+#mayhemBar button{background:#17365c;color:#fff2b3;border:1px solid #66e4ff;border-radius:8px;padding:7px;font-weight:700;cursor:pointer}
+#mayhemNotice{position:fixed;top:15%;left:50%;transform:translateX(-50%);z-index:35;pointer-events:none;background:linear-gradient(120deg,#104c89,#713fab);color:#fff5c0;padding:12px 24px;border-bottom:3px solid #ffd45c;font:bold clamp(16px,2.4vw,32px) system-ui;text-align:center;opacity:0}
+#mayhemNotice.show{animation:mayhemNotice 3s both}
+@keyframes mayhemNotice{0%{opacity:0;transform:translate(-50%,-25px) scale(.8)}12%,80%{opacity:1;transform:translate(-50%,0) scale(1)}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){#mayhemNotice.show{animation-duration:1s}}
+body.mayhemFinal #c{animation:finalZoom 1.2s ease-out both}
+@keyframes finalZoom{from{transform:scale(1)}to{transform:scale(1.065)}}
+@media(prefers-reduced-motion:reduce){body.mayhemFinal #c{animation:none}}

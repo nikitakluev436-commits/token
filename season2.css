@@ -1,0 +1,55 @@
+#start #port #openBook{position:absolute;right:var(--g);top:calc(var(--g) + 10.2em);padding:.55em .78em;color:#ffda68;font-size:.9em;gap:.4em}
+#openBook span{font:900 1.2em system-ui}
+#seasonBook{color:#ecf8ff;background:radial-gradient(ellipse at 80% 0%,#154974,transparent 60%),linear-gradient(145deg,#081b38,#041329);width:min(940px,94vw);max-height:90dvh;box-sizing:border-box;border:1px solid #78c7ee80;border-radius:22px;padding:clamp(15px,3vw,36px);font:15px system-ui;overflow:auto;touch-action:pan-y}
+#seasonBook::backdrop{background:#020e21c9;backdrop-filter:blur(6px)}
+#seasonBook header,#seasonBook .s2history p{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#seasonBook h2,#seasonBook h3{font:clamp(22px,3vw,36px) Deck;margin:.3em 0}
+#seasonBook h3{font-size:20px;margin-top:24px}
+#seasonBook header small{color:#65efd4;font-weight:800;letter-spacing:2px}
+#seasonBook button,#watchBar button,#strideKeys button,#boardRide{font:15px Deck;color:white;border:1px solid #83c2ff70;border-radius:10px;padding:9px 14px;background:#15395a}
+#seasonBook #closeBook{white-space:nowrap}
+.s2marks,.s2rewards{display:grid;gap:9px;margin-top:12px;grid-template-columns:repeat(4,1fr)}
+.s2marks div{border-top:2px solid #57dad0;background:#26849c35;border-radius:5px;padding:13px;text-align:center;font-weight:700}
+.s2marks b{display:block;font:32px Deck;color:#ffdb75}
+.s2rewards{grid-template-columns:repeat(5,1fr)}
+#seasonBook .s2rewards button{display:flex;flex-direction:column;text-align:left;padding:13px;gap:7px;background:#0f3152;border-color:var(--tint)}
+#seasonBook .s2rewards button:disabled{opacity:.67;cursor:default}
+.s2rewards i{color:var(--tint);font:900 30px system-ui}
+.s2rewards span,.s2rewards small{font:600 12px system-ui;color:#c1d8e8}
+.s2rewards span{color:var(--tint);margin-top:auto}
+.s2rewards strong{color:#ffe89a}
+#seasonBook .s2history p{padding:10px 12px;border-radius:8px;background:#ffffff09;font-size:14px;flex-wrap:wrap}
+.s2history b{color:#ffdf73;font:20px Deck}
+#boardRide,#strideKeys,#energyBar,#watchBar,#atlasToast{position:fixed;z-index:24}
+#boardRide{left:50%;bottom:22%;transform:translateX(-50%);background:#082d4dea;color:#ffdf6e}
+#strideKeys{left:16px;bottom:160px}
+#strideKeys button.chosen{color:gold}
+#energyBar{left:15px;bottom:86px;width:180px;height:22px;overflow:hidden;border-radius:6px;background:#122744e8;color:white;font:700 12px system-ui;pointer-events:none}
+#energyBar i{display:block;position:absolute;bottom:0;height:4px}#energyBar span{padding-left:8px}
+#watchBar{bottom:5%;left:50%;transform:translateX(-50%);padding:12px;background:#061f3fe0;color:white;font:17px Deck;border-radius:14px;white-space:nowrap}
+#watchBar button{margin:0 6px}
+#atlasToast{left:50%;top:16%;transform:translateX(-50%);font:16px Deck;background:linear-gradient(105deg,#122441ef,#175075ef);color:#fff;padding:12px 24px;border-left:5px solid #ffda69;max-width:84vw;pointer-events:none;border-radius:10px}
+#atlasToast b{color:#ffdf87;margin-right:9px}
+body:has(#start:not(.hide)) :is(#atlasToast,#boardRide,#energyBar,#strideKeys,#shieldHud,#stormHud,#watchBar),.observing :is(.hud,#mm,#inv,#bpc,#hp,#route,#mats,#ammo,#hint,#pr,#xh,#joy,.tb,#saucerHud,#strideKeys,#boardRide,#energyBar,#shieldHud,#dance,#navR,#msg,#atlasToast){display:none!important}
+#matchResult .result-extra{margin-top:12px;font:15px system-ui;color:#ffe7a6}
+#matchResult button[hidden]{display:none}
+#matchResult{overflow-y:auto}
+#raceSearch main{grid-template-columns:repeat(7,minmax(0,1fr));max-height:59vh;overflow:auto;gap:5px}
+#raceSearch main div{padding:4px;font-size:clamp(11px,1.25vw,15px)}
+#raceSearch main div .tile{width:min(3vw,4.8vh)}
+#stormHud{top:54px}
+#route{top:calc(70px + clamp(175px,20vw,270px))}
+#mm.big{aspect-ratio:40/27}
+@media(max-width:760px){.s2rewards{grid-template-columns:repeat(2,1fr)}.s2marks{gap:4px}.s2marks div{padding:6px;font-size:12px}.s2marks b{font-size:24px}#start #port #openBook{top:32%;font-size:10px}#watchBar{font-size:12px;padding:6px}#watchBar button{font-size:12px;margin:0 2px;padding:7px}#raceSearch main{grid-template-columns:repeat(5,minmax(0,1fr))}#raceSearch main div{font-size:10px}#raceSearch main span{max-width:100%}}
+@media(pointer:coarse){#stormHud{top:auto;bottom:5px}#route{display:none}#energyBar{left:15px;top:70px;bottom:auto;width:130px}#atlasToast{font-size:12px;top:22%;padding:7px}#boardRide{bottom:25%;font-size:13px}#strideKeys button{padding:7px 10px;font-size:13px}}
+@media(max-height:520px){#start #port #openBook{font-size:11px;top:48%}.result-panel{padding:14px 0}.result-badge{width:54px;font-size:34px;margin:6px auto}.result-panel h1{font-size:44px;margin-bottom:10px}.result-actions{margin-top:10px}.result-actions button{font-size:14px;padding:8px 14px}.result-stats span{padding:6px 10px;font-size:12px}}
+#atlasMenu:not([hidden]){position:fixed;z-index:115;bottom:2%;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:repeat(4,1fr);gap:5px;background:#031a32de;border:1px solid #93d2ef77;border-radius:12px;padding:7px;width:min(93vw,720px)}
+#atlasMenu button{font:clamp(10px,1.35vw,15px) Deck;color:white;border-radius:8px;border:1px solid #9bd1e977;background:#174673;padding:7px 3px}
+#atlasMenu button:hover{color:#0d2740;background:#ffde69}
+.observing :is(#rideCar,#pilot,#scope,#hurt,#dur,#rlb,#hm,#enemyMarkers){display:none!important}
+body:has(#matchResult:not(.hide)) :is(.hud,#mm,#inv,#bpc,#hp,#route,#mats,#ammo,#hint,#pr,#joy,#pilot,#rideCar,#scope,#energyBar,#boardRide,#strideKeys,#shieldHud,#dance,#atlasToast,.tb){display:none!important}
+#watchBar{max-width:94vw;text-align:center}
+#matchResult .result-watch{background:#0f505e;border-color:#7aeadb}
+#atlasMenu[hidden],#watchBar[hidden],#energyBar[hidden],#atlasToast[hidden],#boardRide[hidden],#strideKeys[hidden]{display:none!important}
+@media(max-width:500px){#watchBar{white-space:normal}#watchBar span{display:inline-block;max-width:42vw;vertical-align:middle}#atlasMenu:not([hidden]){grid-template-columns:repeat(2,1fr)}.result-actions{gap:6px}.result-actions button{padding:8px 12px;font-size:14px}.result-stats span{min-width:65px;padding:7px;font-size:12px}.result-stats{gap:6px}}
+#boardRide:disabled{color:#d7efff;opacity:1;cursor:default;pointer-events:none}

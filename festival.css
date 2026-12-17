@@ -1,0 +1,40 @@
+#seasonPanel{--outline:#1b1056;--edge:clamp(2px,.32vmin,5px);--pop:0 .16em 0 #17134b;text-shadow:0 .11em #181852;font-size:clamp(17px,2.45vmin,32px)}
+#seasonPanel.showPath #seasonBody,#seasonPanel #seasonBody:has(.quest-list){background:radial-gradient(circle at 14px 14px,#ffffff0d 4px,transparent 5px) 0 0/32px 32px,radial-gradient(ellipse at 44% 5%,#b043f5,#591bca 56%,#251378);padding:0}
+#seasonPanel header{background:linear-gradient(#1787ed,#0652c4);padding-block:1.4vh;border-bottom:4px solid var(--outline)}
+#seasonPanel header strong{font:italic 1.26em Deck}
+#seasonPanel header nav button,#seasonPanel #seasonClose,#seasonPanel .paging button{font:1em Deck;background:#20237b;border:var(--edge) solid #111650;box-shadow:inset 0 3px #ffffff3d,var(--pop);border-radius:10px;color:white}
+#seasonPanel header nav button.active,#seasonPanel #takeAll,#seasonPanel .quest-list button:enabled{background:linear-gradient(#ffcd3a,#ff7914);color:white;text-shadow:0 2px #872716;border-color:#47205c}
+#seasonPanel .xp{font:clamp(15px,2.1vmin,29px) Deck;background:#172475;padding-block:1.3vh}
+#seasonPanel .xp progress{height:1.1em}
+#seasonPanel #routePass{gap:2.5vh;padding:2vh 3vw}
+#seasonPanel #rewardsLine{max-width:none;--count:5;scrollbar-width:none;padding:1.7vh 0 2vh}
+#seasonPanel #rewardsLine button{width:calc(100% / var(--count) - 1vw);margin:0 .5vw;gap:1.2vh;padding:1.8vh .25em 1.3vh;overflow:hidden;border:var(--edge) solid #16094c;box-shadow:inset 0 .24em #aff6ff,inset 0 -.25em #0e38a3,0 .24em #241057;background:linear-gradient(145deg,#43eaff,#1482f7 68%,#174ac6);border-radius:.73em;transform:skew(-2deg);font:clamp(16px,1.43vw,34px) Deck;text-shadow:0 .12em #092571}
+#seasonPanel #rewardsLine button:nth-child(5n){background:linear-gradient(140deg,#ff95fa,#a735e7 67%,#6524c6);box-shadow:inset 0 .22em #ffc4ff,var(--pop)}
+#seasonPanel #rewardsLine button[aria-pressed=true]{outline:var(--edge) solid #ffea57;outline-offset:-.22em;transform:translateY(-.65vh);background:linear-gradient(155deg,#ffe24a,#ff8d1c);box-shadow:inset 0 .18em #fffaa1,var(--pop)}
+#seasonPanel #rewardsLine :is(.tile,.axe){width:min(15vw,23vh);height:min(15vw,23vh);border-radius:16%;box-shadow:0 .13em #12226188}
+#seasonPanel #rewardsLine small,#seasonPanel #rewardsLine span{background:#14175eda;color:white;font:.81em Deck;padding:.25em .7em;border-radius:2em;margin:0}
+#seasonPanel #rewardsLine .ready span{background:#146742;color:#b4ff6d}
+#seasonPanel #rewardsLine .taken span{color:#73ffdb}
+#seasonPanel #rewardsLine b{min-height:2.18em;line-height:1.09;-webkit-text-stroke:.028em #192457}
+#seasonPanel #routePass #detail{width:100%;background:#26116be6;border:var(--edge) solid #16094c;font:clamp(16px,1.35vw,30px) Deck;box-shadow:inset 0 3px #896aff}
+#seasonPanel #detail h2{font:1.55em Deck;color:#ffe451}
+#seasonPanel #detail small,#seasonPanel #detail #tryItem{font:.9em Deck}
+#seasonPanel #detail #claim{font:italic clamp(20px,2vw,46px) Deck;min-width:23vw}
+#seasonPanel #seasonBody:has(.quest-list){padding:2.5vh 3vw;overflow:auto}
+#seasonPanel .quest-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.3vh 1.6vw}
+#seasonPanel .quest-summary{background:none;padding:0;margin:0 0 2.5vh;font:italic 1.1em Deck}
+#seasonPanel .quest-summary strong{font:1em Deck;color:#ffe654}
+#seasonPanel .quest-card,#seasonPanel .quest-bonus{display:grid;grid-template-columns:auto 1fr;grid-template-rows:1fr auto;align-items:center;gap:1.3vh .8em;padding:1.2em .9em .75em;margin:0;min-height:27vh;border:var(--edge) solid var(--outline);border-radius:.85em;background:linear-gradient(145deg,#28cfff,#0964e6);font:clamp(16px,1.36vw,34px) Deck;box-shadow:inset 0 .2em #98f4ff,var(--pop)}
+#seasonPanel .quest-list .tile{width:min(7.4vw,13vh);border-radius:22%;box-shadow:var(--pop)}
+#seasonPanel .quest-list small,#seasonPanel .quest-summary small{font:600 .79em/1.23 system-ui;color:#e4f9ff;text-shadow:none;margin-top:.42em}
+#seasonPanel .quest-meter{height:.74em;background:#101e62;border:2px solid #161252;margin:.52em 0 .3em}
+#seasonPanel .quest-meter i{background:#80ff59;height:100%}
+#seasonPanel .quest-copy span{font:1em Deck;color:#ffed67}
+#seasonPanel .quest-list button{grid-column:1/-1;max-width:none;width:100%;font:.9em Deck;justify-content:center;padding:.42em;background:#173378;border:2px solid #161252;opacity:1}
+#seasonPanel .quest-bonus{background:linear-gradient(145deg,#e160fb,#7425c5);box-shadow:inset 0 .2em #ffbcff,var(--pop)}
+#seasonPanel:has(.quest-list) footer{display:none}
+#raceSearch main div{padding:.6vh 1vw}
+#raceSearch .tile{width:min(10vw,6vh)}
+@media(max-width:1050px){#seasonPanel .quest-list{grid-template-columns:repeat(2,minmax(0,1fr))}#seasonPanel #rewardsLine{--count:4}#seasonPanel header nav button{font-size:15px}}
+@media(max-width:640px){#seasonPanel .quest-list{grid-template-columns:1fr}#seasonPanel .quest-list .tile{width:17vw}#seasonPanel .quest-summary strong{display:none}#seasonPanel .quest-card,#seasonPanel .quest-bonus{min-height:0;font-size:18px;padding:12px}#seasonPanel #rewardsLine{--count:3}#seasonPanel #rewardsLine button{font-size:13px;min-height:26vh}#seasonPanel #rewardsLine :is(.tile,.axe){width:24vw;height:24vw}#seasonPanel header nav button{font-size:12px;padding:6px}#seasonPanel #routePass #detail{font-size:14px;padding:12px}#seasonPanel .xp{font-size:12px}#seasonPanel #detail #tryItem{font-size:10px}}
+@media(max-height:560px) and (min-width:641px){#seasonPanel .xp,#seasonPanel header{padding-block:3px;font-size:13px}#seasonPanel #routePass{gap:4px;padding:6px 3vw}#seasonPanel #rewardsLine button{font-size:14px;gap:3px}#seasonPanel #rewardsLine b{min-height:1.15em}#seasonPanel #rewardsLine :is(.tile,.axe){width:17vh;height:17vh}#seasonPanel #routePass #detail{font-size:12px;padding:5px 12px}#seasonPanel .paging button{font-size:13px;padding:3px 10px}#seasonPanel #detail #claim{font-size:16px}}

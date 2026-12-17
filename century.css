@@ -1,0 +1,42 @@
+#start #port #launch{width:min(42vw,clamp(240px,31vw,520px))}
+#start #port #launch #lobbyPlay{font-size:clamp(23px,min(5.7vw,7vh),80px);padding:.36em .1em;line-height:1.1;border-radius:.22em;box-shadow:0 .11em #ce6e09,0 .15em .65em #08244577}
+#matchQueue,#laurels,#portWipe{position:fixed;inset:0;z-index:1800;overflow:hidden;color:white;text-align:center;font-family:Deck,sans-serif}
+#matchQueue{display:grid;place-items:center;background:radial-gradient(ellipse,#0876aaef,#041d45f5 75%);backdrop-filter:blur(7px);transition:opacity .32s}
+#matchQueue.fade{opacity:0;pointer-events:none}
+#matchQueue small{color:#9beeff;font-size:clamp(10px,1.6vw,21px);letter-spacing:.08em}
+#matchQueue h1{color:white;font:italic min(9vw,13vh) Deck;margin:.2em 0;text-shadow:0 .07em #08235d}
+#matchQueue time{display:block;font:italic min(7vw,10vh) Deck;color:#ffde56;margin:0 auto .5em}
+#matchQueue time:before{content:'';display:inline-block;width:.6em;height:.6em;margin-right:.3em;border:.07em solid #ffffff38;border-top-color:#fff;border-radius:100%;animation:compass 1s linear infinite}
+#matchQueue button{font:clamp(15px,2vw,22px) Deck;color:white;padding:.55em 2em;border:1px solid #91e5ff;border-radius:12px;background:#082959;cursor:pointer}
+#matchQueue.ready h1{color:#ffe456;animation:salute .62s both}
+#matchQueue.ready :is(button,time){visibility:hidden}
+#laurels{--metal:#ffdc4c;--sea:#007eeb;pointer-events:none;background:radial-gradient(ellipse at 50% 24%,transparent 44%,#01183470);animation:disperse 3.9s both}
+#laurels[data-rank="2"]{--metal:#cef6ff;--sea:#455dd8}
+#laurels[data-rank="3"]{--metal:#ffb370;--sea:#ad3c59}
+.celebrating #c{animation:pushIn 4s ease-out both}
+.celebrating #compHud{visibility:hidden}
+.flourish{position:absolute;top:9%;left:50%;width:12em;transform:translateX(-50%) rotate(-3deg);font-size:min(7.3vw,10vh);filter:drop-shadow(0 .09em .03em #07173b77)}
+.flourish svg{display:block;width:5em;margin:auto;color:var(--metal);animation:salute .7s .14s both}
+.flourish section{display:flex;align-items:center;justify-content:center;height:1.85em;gap:.25em;font-style:italic;background:linear-gradient(164deg,#ffffff63,transparent 50%),linear-gradient(175deg,var(--sea) 58%,#002f77);clip-path:polygon(0 7%,98% 0,96% 33%,100% 29%,95% 94%,4% 100%,6% 78%,1% 83%);animation:unfold .48s both;position:relative}
+.flourish section:after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,#fff9,transparent 60%);animation:shineWave 1s .65s both}
+.flourish b,.flourish strong{font-weight:400;text-shadow:0 .07em #06245e;animation:salute .55s .21s both}
+.flourish b{font-size:1.38em;color:var(--metal)}
+.flourish small{display:inline-block;vertical-align:top;font-size:.3em;letter-spacing:.14em;background:var(--metal);color:#0a2150;padding:.4em 1.4em;transform:skew(-9deg);animation:salute .5s .5s both}
+#laurels i{position:absolute;top:28%;left:50%;width:.55vw;height:1vw;animation:fountain var(--t) var(--d) both}
+#matchResult:not(.hide){animation:unveil .56s both}
+#matchResult .result-stats span{animation:salute .55s .4s both}
+#matchResult .result-stats span:nth-child(2){animation-delay:.54s}
+#matchResult .result-stats span:nth-child(3){animation-delay:.68s}
+#portWipe{background:linear-gradient(115deg,#06224c 40%,#086ca8 75%,#11cde1 75%,#11cde1 79%,#ffda55 79%);animation:unveil .42s both}
+#portWipe.sail{animation:sailOut .5s both}
+@keyframes compass{to{transform:rotate(1turn)}}
+@keyframes pushIn{to{transform:scale(1.075)}}
+@keyframes unveil{from{clip-path:polygon(0 0,0 0,-30% 100%,0 100%)}to{clip-path:polygon(0 0,130% 0,100% 100%,0 100%)}}
+@keyframes sailOut{to{transform:translateX(101%)}}
+@keyframes salute{0%{opacity:0;transform:scale(2) translateY(-.4em)}60%{opacity:1;transform:scale(.92)}80%{transform:scale(1.06)}}
+@keyframes unfold{from{transform:scaleX(.03)}70%{transform:scaleX(1.05)}}
+@keyframes shineWave{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+@keyframes disperse{0%,100%{opacity:0}8%,92%{opacity:1}}
+@keyframes fountain{0%{opacity:0}6%{opacity:1}35%{transform:translate(var(--x),var(--y)) rotate(310deg)}100%{transform:translate(var(--x),110vh) rotate(840deg)}}
+@media(prefers-reduced-motion:reduce){#laurels *,#matchQueue *,#matchResult *,#portWipe,.celebrating #c{animation:none!important}#laurels i,#laurels section:after{display:none}}
+.flourish strong{font-size:.93em;white-space:nowrap}

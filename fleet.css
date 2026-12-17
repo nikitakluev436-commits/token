@@ -1,0 +1,63 @@
+.tile.pirates{background-image:url(assets/pirates.webp)}.tile.styles{background-image:url(assets/styles.webp)}
+#port #lobbyCollection,#port article,#ward[hidden],#dance[hidden],body:has(#start:not(.hide)) #dance{display:none!important}
+#port #profile{margin-right:auto}
+#port main nav{display:flex;position:relative;inset:auto;margin:0;width:24vw;flex-flow:column;gap:1vh;align-items:stretch;overflow:auto;max-height:100%;padding:5px}
+#port main nav button{display:flex;justify-content:flex-start;background:linear-gradient(112deg,#0d3860fa,#041731d9);border:1px solid #9ddfff55;border-left:4px solid #38ceff;font:clamp(12px,min(1.55vw,3.2vh),27px) Deck;min-height:7vh;padding:.55vh 1vw;animation:enterDeck .45s;transition:.2s}
+#port main nav button:hover{transform:translateX(4px);background:#125188}
+#port main nav button:is(#lobbyPass,#legend){border-left-color:#ffc32a;color:#ffdf62}
+#port main nav :is(.tile,.axe){width:min(4vw,6vh);height:min(4vw,6vh)}
+#port main #hero{display:block;inset:1% 26% 0;z-index:0;animation:none;background:radial-gradient(ellipse 43% 6% at center 93%,#3acfea99,#125d9355 85%,transparent);pointer-events:auto}
+#hero canvas,#tryOn canvas{width:100%;height:100%;touch-action:none;cursor:grab;position:static;display:block}
+#start.sunset{background:linear-gradient(#ae385389,#34134baa),url(assets/pirate-season-bg.webp) center/cover}
+#dance{position:fixed;left:1vw;top:46%;z-index:21;background:#06294acc;color:white;font:14px Deck;padding:7px}
+#ward,#vault{position:fixed;inset:0;z-index:300;display:flex;flex-direction:column;gap:1.7vh;padding:3vh 4vw;color:white;background:radial-gradient(ellipse at 76% 40%,#157dad,#092651 50%,#071331);font:clamp(14px,1.5vw,26px) Deck}
+#ward header,#ward nav,#ward section,#vault section{display:flex;gap:1vw;align-items:center}
+#ward header{justify-content:space-between;font-size:1.4em}
+#ward button,#vault button{background:#102f59;color:white;border:2px solid #6fdfff55;padding:.55em .75em;font:inherit;border-radius:13px;transition:.16s;white-space:nowrap}
+#ward nav{overflow:auto;flex:none;font-size:.87em}
+#ward button.chosen,#ward #wear,#vault #leaveVault{background:#ffda48;color:#111d38}
+#ward button:hover,#vault button:hover{border-color:white;filter:brightness(1.13)}
+#ward section{flex:1;min-height:0;align-items:stretch}
+.stock{display:grid;grid-template-columns:repeat(3,1fr);gap:1vw;width:56%;overflow:auto;align-content:start;padding:3px}
+#ward .stock button,#vault section button{display:flex;flex-direction:column;align-items:center;white-space:normal;gap:6px;font-size:.88em;min-width:0}
+.stock :is(.tile,.axe),#vault .tile{width:min(12vw,20vh);height:min(12vw,20vh)}
+#ward article,#vault{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:1.4vh}
+#ward article{flex:1;min-width:0}
+#ward article b{font-size:1.5em}#ward small{font:600 .8em system-ui}
+#tryOn,.sceneArt{width:100%;min-height:0;flex:1;filter:drop-shadow(0 14px 8px #0005)}
+.sceneArt{background:url(assets/pirate-season-bg.webp) center/cover;border-radius:22px}
+#ward #wear{width:90%}#ward #wear:disabled{background:#18395c;color:#beecff}
+#seasonPanel #detail #tryItem{padding:0;background:none;border:0;flex-direction:column;font-size:10px;gap:2px}
+#tryItem :is(.tile,.axe){width:clamp(40px,8vh,90px);height:clamp(40px,8vh,90px)}
+#vault{background:linear-gradient(#03153277,#021128ee),url(assets/season-pass-hero.webp) center/cover}
+#vault h1{color:#ffdf62;text-shadow:0 3px #121443}#vault section button{animation:rewardPop .55s}
+@media(max-aspect-ratio:4/5){
+#port main nav{width:46vw;gap:5px;max-height:85%;align-self:flex-start;margin-top:2vh}
+#port main nav button{min-height:5.6vh;font-size:3.5vw}
+#port main nav :is(.tile,.axe){width:8vw;height:8vw}
+#port main #hero{inset:1% 0 24% 46%}
+#port main aside{position:absolute;bottom:1%;left:4%;width:92%;display:flex;height:19%;gap:2vw}
+#port #lobbyPassTeaser{height:100%;width:60%;font-size:14px}#port aside>div{flex:1}
+#ward section{flex-direction:column}.stock{width:100%;height:39%;grid-template-columns:repeat(3,1fr)}
+.stock :is(.tile,.axe){width:17vw;height:17vw}#ward article{min-height:0}
+#seasonPanel #detail #tryItem :is(.tile,.axe){width:48px;height:48px}
+}
+@media(max-height:500px){#port main nav button{padding:1px 5px;min-height:7.6vh}#port main nav small{display:none}#ward{font-size:12px}#ward header{font-size:14px}}
+#port main nav button{width:100%;flex-direction:row;flex-shrink:0}
+@media(max-aspect-ratio:4/5){#port main nav{max-height:76%;margin-top:1vh}#port main nav button{padding:4px 6px;min-height:5.9vh}#port main nav #legend small{display:none}#port main nav #legend{font-size:3.3vw}}
+#raceSearch{position:fixed;inset:0;z-index:20000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2vh;background:radial-gradient(ellipse,#145eb5d9,#05133bf7),url(assets/pirate-season-bg.webp) center/cover;color:white;font:clamp(13px,2.3vh,22px) Deck}
+#raceSearch small{letter-spacing:2px;color:#73ffe7}
+#raceSearch h1{margin:0;font:clamp(24px,min(8vw,7vh),64px) Deck;text-shadow:0 4px #04163a;transform:skew(-6deg)}
+#raceSearch strong{font:1.4em Deck;color:#ffdc51}
+#raceSearch main{display:grid;grid-template-columns:repeat(2,1fr);gap:1vh 2vw;width:min(680px,92vw)}
+#raceSearch main div{display:flex;align-items:center;gap:1vw;padding:1vh 1vw;border-radius:12px;background:#041943ab;border:2px solid #5797d2;font-size:clamp(11px,3vw,19px)}
+#raceSearch .tile{width:min(10vw,7vh);filter:brightness(.2)}
+#raceSearch main .ready{background:linear-gradient(110deg,#006c91,#092453);border-color:#4df8d5;animation:crewJoin .31s ease-out}
+#raceSearch .ready .tile{filter:none}
+#raceSearch button{background:#0a1e45;border:1px solid #accfff;color:white;padding:.5em 2em;font:inherit;border-radius:12px}
+@keyframes crewJoin{from{transform:scale(.88);opacity:.4}70%{transform:scale(1.04)}}
+#raceSearch main{grid-template-columns:repeat(3,minmax(0,1fr));width:min(930px,94vw);gap:.7vh 1vw}
+#raceSearch main div{padding:.6vh .65vw;min-width:0;font-size:clamp(11px,min(2vw,3vh),24px)}
+#raceSearch main span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#raceSearch .tile{width:min(6vw,6vh);flex-shrink:0}
+@media(max-width:550px) and (orientation:portrait){#raceSearch main{grid-template-columns:repeat(2,minmax(0,1fr))}#raceSearch main div{font-size:14px}}

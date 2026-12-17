@@ -1,0 +1,9 @@
+/* Individual painted portraits for the six captain costumes. */
+.skinPortrait{display:block;flex:none;aspect-ratio:1;object-fit:cover;border-radius:10px}
+#ward .stock .skinPortrait{width:min(12vw,20vh);height:auto}
+#seasonPanel :is(#rewardsLine,#detail,#tryItem,.faces,.preview) .skinPortrait{width:clamp(42px,14vh,160px);height:auto}
+#seasonPanel #tryItem .skinPortrait{width:clamp(40px,8vh,90px)}
+#face .skinPortrait{width:48px;outline:2px solid #f4c557;border-radius:50%}
+@media(max-aspect-ratio:4/5){#ward .stock .skinPortrait{width:17vw}#face .skinPortrait{width:36px}}
+@media(max-height:500px){#ward .stock .skinPortrait{width:min(12vw,16vh)}}
+#lobbyPassTeaser .skinPortrait{width:3.75em;height:3.75em;flex:none;object-fit:cover;border-radius:.7em}

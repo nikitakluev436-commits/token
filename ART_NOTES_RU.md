@@ -1,0 +1,35 @@
+# Облики капитанов
+
+В гардеробе у каждого из шести обликов свой портрет. Седьмой портрет используется для базового капитана. Изображения лежат в assets/captains. Подробные модели создаются в sculpt.js, portrait3d.js, tailor3d.js и companion3d.js. Для матча используется отдельная геометрия из captain-lite.js. Это процедурные 3D-модели, разработанные по мотивам иллюстраций. Портреты служат отдельными изображениями для карточек.
+
+## Генерация портретов
+
+Использован встроенный генератор изображений. Для шести обликов к запросу был приложен снимок гардероба. Ниже сохранены запросы для воспроизведения.
+
+### Алый юнга
+
+Create a brand-new single square 1:1 game inventory portrait of the Scarlet Cabin Boy pirate, inspired by the FIRST top-left portrait in the supplied wardrobe screenshot only. Original stylized 3D animated adventure game character, a cheerful young adult pirate with tousled dark chestnut sculpted hair, confident expressive brows and warm brown eyes, red tricorn hat with gold piping and small nautical emblem, red coat with gold embroidered high collar and cream shirt, red scarf, gold hoop earring. Frame head and upper shoulders close up in a flattering three-quarter view, face centered, hat fully visible with margin. Rich sculpted forms, premium hand-painted 3D animation render with nuanced materials, soft cinematic studio light, sharp clean silhouette, simple deep ocean blue gradient background. No text, no letters, no UI, no watermark, no border, only one character. Square composition.
+
+### Призрачный капитан
+
+Create a NEW single square 1:1 game inventory portrait, one character only. Spectral Captain, an elderly sea ghost pirate with flowing luminous turquoise hair and long wind-swept curling teal beard and curled moustache, glowing pale aqua eyes, broad angular brows, dark deep teal tricorn with bright cyan edges and small stylized octopus crest, layered high-collar teal captain coat with anchor-shaped clasp. Match the top middle portrait in the screenshot as a visual guide. Original premium stylized 3D animated adventure game character portrait, beautifully sculpted forms, nuanced materials, polished hand-painted 3D animation quality, sharp clean silhouette. Close-up head and upper shoulders, three-quarter view, face centered, hat fully visible with margin. Simple deep ocean blue gradient background, soft cinematic studio light. No text, no letters, no UI, no watermark, no border. Different and distinctive character design.
+
+### Лорд глубин
+
+Create a NEW single square 1:1 game inventory portrait, one character only. Lord of the Depths, a mysterious purple sea-creature pirate captain with a broad octopus face, sculpted curling purple tentacles with suction cups, narrowed golden eyes, purple brow ridge, dark plum tricorn with gold trim and pink octopus emblem, richly tailored dark pirate coat. Match the top right portrait in the screenshot as a visual guide. Original premium stylized 3D animated adventure game character portrait, beautifully sculpted forms, nuanced materials, polished hand-painted 3D animation quality, sharp clean silhouette. Close-up head and upper shoulders, three-quarter view, face centered, hat fully visible with margin. Simple deep ocean blue gradient background, soft cinematic studio light. No text, no letters, no UI, no watermark, no border. Different and distinctive character design.
+
+### Золотой призрак
+
+Create a NEW single square 1:1 game inventory portrait, one character only. Golden Ghost, an enigmatic regal pirate with an elegant angular polished gold full-face mask, narrow black eye slits, long flowing silver white hair, black violet tricorn with sculpted gold crown points, black and gold ceremonial coat and pale spotted fur shoulder mantle. Match the bottom left portrait in the screenshot as a visual guide. Original premium stylized 3D animated adventure game character portrait, beautifully sculpted forms, nuanced materials, polished hand-painted 3D animation quality, sharp clean silhouette. Close-up head and upper shoulders, three-quarter view, face centered, hat fully visible with margin. Simple deep ocean blue gradient background, soft cinematic studio light. No text, no letters, no UI, no watermark, no border. Different and distinctive character design.
+
+### Корсар бездны
+
+Create a NEW single square 1:1 game inventory portrait, one character only. A distinct original Abyss Corsair pirate, a midnight navy deep-sea explorer wearing a dark navy broad tricorn with silver coral branch ornament and one sweeping turquoise feather, deep indigo layered sea cloak, weathered bronze diving collar, a dark blue face with luminous cyan eyes and three small pearl markings, long midnight blue flowing hair. Elegant mysterious undersea aesthetic. Clearly different from a turquoise bearded ghost or gold mask. Original premium stylized 3D animated adventure game character portrait, beautifully sculpted forms, nuanced materials, polished hand-painted 3D animation quality, sharp clean silhouette. Close-up head and upper shoulders, three-quarter view, face centered, hat fully visible with margin. Simple deep ocean blue gradient background, soft cinematic studio light. No text, no letters, no UI, no watermark, no border. Different and distinctive character design.
+
+### Владыка моря
+
+Create a NEW single square 1:1 game inventory portrait, one character only. A distinct original Sea Sovereign pirate, regal ocean monarch with sculpted swept-back pearl white hair and short sculpted white beard, a luminous aquamarine shell-shaped crown over a navy tricorn, teal scale-pattern royal mantle with gold and pearl ornaments, striking deep ocean blue coat and a large turquoise jewel clasp. Confident mature face, sea monarch aesthetic, clearly different from a gold masked ghost and dark blue corsair. Original premium stylized 3D animated adventure game character portrait, beautifully sculpted forms, nuanced materials, polished hand-painted 3D animation quality, sharp clean silhouette. Close-up head and upper shoulders, three-quarter view, face centered, hat fully visible with margin. Simple deep ocean blue gradient background, soft cinematic studio light. No text, no letters, no UI, no watermark, no border. Different and distinctive character design.
+
+### Базовый капитан
+
+Single square 1:1 close-up game inventory portrait of an original friendly blue-coated pirate captain, youthful adult with warm brown skin, dark curly sculpted hair, confident kind smile and large expressive amber eyes, bright royal blue tricorn hat with gold piping and a small turquoise compass emblem, a single red feather, gold hoop earring, deep blue tailored coat with gold epaulettes, cream cravat and red scarf. Premium stylized 3D animated adventure game character, beautifully sculpted forms, nuanced materials, polished hand-painted 3D animation quality, sharp clean silhouette. Head and upper shoulders in three-quarter view, hat fully visible with margin, simple deep ocean blue gradient background, soft cinematic studio light. No text, letters, UI, watermark, or border. One character only.

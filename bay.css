@@ -1,0 +1,74 @@
+#start,#start.sunset{background:#5bbbee}
+#start #port{position:relative;display:block;isolation:isolate;overflow:hidden;--g:clamp(10px,2.6vmin,32px);--u:clamp(14px,2.3vmin,28px);font:var(--u) Deck}
+#sea{position:absolute;inset:-2%;background:linear-gradient(0deg,#012d51ab,transparent 28%),url(assets/bay.webp) center/cover;transform:translateX(var(--offset,0));transition:transform .65s;z-index:-2}
+.sunset #sea{filter:sepia(.48) saturate(1.45) hue-rotate(-22deg)}
+#sea:after{content:'';position:absolute;inset:65% 0 0;background:repeating-radial-gradient(ellipse 155px 7px at 51% 70%,#fff4,transparent 7%,transparent 100%);mask-image:linear-gradient(transparent,black,transparent);animation:tideGlow 12s infinite alternate linear}
+@keyframes tideGlow{to{transform:translate(2%,3%);opacity:.3}}
+#start #port #hero{inset:10% 22% 1%;background:none;z-index:-1;pointer-events:auto;filter:drop-shadow(0 9px 8px #0521464d);animation:enterDeck .36s}
+#start #port button,#lobbyInfo .lobby-info-body button{background:linear-gradient(155deg,#133f69f5,#061e43fa);border:2px solid #b8edff88;box-shadow:0 4px #031639ba,0 6px 13px #08284c55;border-radius:1em;font:inherit;color:white;gap:.52em;display:flex;align-items:center;justify-content:center;padding:.45em .75em;transition:transform .16s,filter .18s}
+#start #port button:hover{transform:translateY(-2px);filter:brightness(1.13)}#start #port button:active{transform:scale(.95)}
+.bu{display:block;flex:none;background:url(assets/ui.webp) 0 0/400% 400%;width:2em;aspect-ratio:1;transition:transform .22s}
+button:hover .bu{transform:rotate(-6deg) scale(1.06)}
+#port #bar,#port #rail,#port #launch,#port #legend,#port #lobbyPassTeaser,#port #lobbyDaily{position:absolute;animation:enterDeck .36s}
+#bar{inset:var(--g) var(--g) auto;display:flex;gap:.6em;align-items:center}
+#start #bar #profile{margin-right:auto;padding:.22em .8em .22em .34em}
+#profile #face :is(i,.tile){width:3em}
+#bar small,#port #lobbyPassTeaser small{font: .78em Deck;color:#ffdf6b}
+#port progress{display:block;appearance:none;border:none;width:100%;height:.34em;margin-top:.24em;border-radius:1em;overflow:hidden;background:#021331}
+#port progress::-webkit-progress-bar{background:#021331}#port progress::-webkit-progress-value{background:#33f5db}
+#start #bar #lobbySettings{padding:.43em}
+#start #port #legend{top:var(--g);left:50%;translate:-50% 0;background:#06365bbd;border-color:#adebff88;font-size:1em;box-shadow:none;border-radius:3em}
+#rail{left:var(--g);top:47%;transform:translateY(-50%);display:grid;gap:1.5vh}
+#start #rail button,#start #port #lobbyDaily{flex-direction:column;gap:0;font-size:.89em;padding:.26em;width:6.6em;background:linear-gradient(#136299df,#092355f7)}
+#rail .bu{width:min(4.2em,9vh)}
+#start #port #lobbyDaily{right:var(--g);top:calc(var(--g) + 4.8em);width:4.4em}
+#lobbyDaily .bu{width:3.4em}#lobbyDaily.taken{opacity:.72}
+#lobbyDaily:not(.taken):after{content:'';position:absolute;top:-3px;right:-4px;border-radius:50%;background:#ff5739;width:.8em;height:.8em;border:2px solid white}
+#start #port #lobbyPassTeaser{width:auto;height:auto;min-height:0;flex-direction:row;bottom:var(--g);left:var(--g);padding:.5em .84em .5em .5em;background:linear-gradient(120deg,#7436b5,#211758);border-color:#d9bcff}
+#lobbyPassTeaser :is(.tile,.axe){width:3.75em;height:3.75em;border-radius:.7em}
+#launch{display:grid;gap:1.5vh;bottom:var(--g);right:var(--g);width:clamp(206px,24vw,430px)}
+#start #launch #lobbyPlay{font:italic clamp(24px,5vh,68px) Deck;padding:.32em;background:linear-gradient(#fff686,#ffbf14);border:2px solid #fff2a1;border-radius:.42em;color:#442009;box-shadow:0 5px #c1610b,0 8px 15px #00133c91}
+#launch b{font-size:.68em}#start #launch #mode{padding:.25em;font-size:.96em}
+#modes{margin:auto;width:min(92vw,760px);background:#0c2950;color:white;border:2px solid #88d4ff;border-radius:22px;padding:2vh 2vw;font:inherit;text-align:center}
+#modes::backdrop{background:#03152ebe}#modes>div{display:flex;gap:1vw}#modes h2{margin:1vh 0 3vh}
+#start #modes div button{flex-direction:column;width:50%;text-align:center;padding:.5em}
+#start #modes button[aria-pressed=true]{border-color:gold}
+#modes i{width:100%;aspect-ratio:1;max-height:43vh;background:url(assets/modes.webp) left center/200% auto;border-radius:12px}
+#modes #goComp i{background-position:right center}
+#start #modes #exitMode{position:absolute;right:6px;top:6px;padding:5px 12px}
+#lobbyInfo .lobby-info-body button{display:inline-flex;font:15px Deck}
+@media(max-width:950px){#bar{font-size:.9em}#start #port #legend{font-size:.87em}#start #port #lobbyPassTeaser{font-size:.83em}}
+@media(max-height:520px){#start #port #hero{inset:12% 19% 0}#start #rail button{flex-direction:row;width:9em;justify-content:start;gap:5px}#rail{top:48%;gap:2vh}#start #port #lobbyPassTeaser{font-size:11px}#launch{width:190px}#start #launch #mode{font-size:12px}}
+@media(max-aspect-ratio:1/1){#start #port #legend{top:12%;font-size:1em}#start #port #hero{inset:19% 0 23% 14%}#rail{top:48%}#start #rail button{width:5.9em;font-size:.8em}#start #port #lobbyDaily{top:21%;font-size:.72em}#bar{gap:4px}#start #bar button{padding:5px}#start #port #lobbyPassTeaser{width:42%;flex-direction:column;text-align:center;gap:3px;padding:5px;min-height:109px}#launch{width:49%;gap:10px}#start #launch #mode{font-size:11px;min-height:44px}#start #launch #lobbyPlay{font-size:23px;height:56px}#modes>div{flex-direction:column;gap:12px}#start #modes div button{width:100%}#modes i{max-height:23vh}#sea{background-position:60% center}}
+@media(prefers-reduced-motion:reduce){#port *{animation:none!important;transition:none!important}}
+.bu.row1,.bu.row2,.bu.row3{clip-path:inset(14% 0 0)}
+.bu.row0{background-size:414% 414%;clip-path:inset(0 4% 0 4%)}
+#start #port #legend{white-space:nowrap}
+#start #port #hero{filter:drop-shadow(0 6px 5px #06254e40)}
+#start #port #lobbyPlay:after{display:none}
+@media(max-width:440px){#start #port #legend{top:10%}#start #port #hero{inset:16% 0 22% 15%}}
+#start #port #legend{max-width:94vw;width:max-content} @media(max-width:740px) and (orientation:landscape){#start #port #legend{top:16%;font-size:11px;left:25%}#bar{font-size:11px}}
+#start #port #launch{grid-template-columns:minmax(0,1fr);margin-right:4px}
+#start #port #launch button{min-width:0;width:100%;transform:none;box-sizing:border-box}
+#start #port #launch button:active{transform:scale(.97)}
+#start #port #rail button{padding:.45em .15em;gap:.28em;line-height:1.15}
+#start #port #rail .bu{width:min(4em,8vh);background-size:400% 400%;clip-path:inset(9% 3% 0);transform:translateY(-4%)}
+#rail .bu.row0{background-position-y:3%!important}
+#start #port #hero{filter:none}
+#sea:after{display:none}
+#seasonPanel.showPath #seasonBody{overflow:auto;padding:0;background:radial-gradient(ellipse at top,#15558a,#071c39)}
+#routePass{display:flex;flex-direction:column;justify-content:center;gap:clamp(6px,3vh,36px);min-height:100%;padding:2vh 4vw}
+#routePass .paging{display:flex;justify-content:center;align-items:center;gap:12px}
+#seasonPanel .paging button{font-size:clamp(14px,2vh,22px);padding:8px 17px}
+#rewardsLine{--count:5;position:relative;display:flex;overflow:auto;max-width:1250px;width:100%;align-self:center;scrollbar-width:thin;scrollbar-color:#529ccc transparent;padding:8px 0 14px}
+#seasonPanel #rewardsLine button{flex:none;flex-direction:column;background:#11355b;border:2px solid #437398;width:calc(100% / var(--count) - 10px);margin:0 5px;padding:1.5vh .3em;gap:1.4vh;text-align:center;font-size:clamp(13px,1.25vw,20px)}
+#seasonPanel #rewardsLine button[aria-pressed=true]{border-color:#ffda54;background:#18578a}
+#rewardsLine :is(.tile,.axe){width:min(85%,19vh);height:auto;aspect-ratio:1}
+#rewardsLine b{min-height:2.4em;display:grid;align-items:center}
+#rewardsLine span{color:#afc7e0;font:600 .86em system-ui}
+#rewardsLine .ready span{color:#ffda54}#rewardsLine .taken span{color:#65ead4}
+#routePass #detail{margin:0 auto;width:min(100%,920px);background:#06182f;border-radius:18px;padding:1.7vh 2vw}
+#seasonPanel.showPath footer:has(#seasonAd[hidden]){display:none}
+@media(max-width:950px){#rewardsLine{--count:4}}
+@media(max-width:620px){#rewardsLine{--count:3}#seasonPanel #rewardsLine button{font-size:12px;margin:0 2px;width:calc(100% / 3 - 4px)}}
+@media(max-height:540px){#routePass{gap:2px;padding:2px 3vw}#seasonPanel #rewardsLine button{gap:2px;padding:3px}#rewardsLine b{min-height:1.1em}#rewardsLine :is(.tile,.axe){width:13vh}#rewardsLine{padding:4px 0}#seasonPanel .paging button{padding:4px 12px}}

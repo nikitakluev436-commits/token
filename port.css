@@ -1,0 +1,212 @@
+@font-face{font-family:Deck;src:url(assets/title.ttf)}
+#start{padding:0;z-index:120;background:linear-gradient(0deg,#021833 0%,transparent 38%),linear-gradient(90deg,#021935ee,transparent 52%,#05173733),url(assets/pirate-season-bg.webp) center/cover}
+#port,#seasonPanel{color:white;font:16px Deck,system-ui;width:100%;height:100dvh;display:flex;flex-direction:column;--pad:4vw;--gold:#ffda48;--sea:#5df6e5;text-align:left}
+#port *,#seasonPanel *{box-sizing:border-box}
+:is(#port,#seasonPanel) button{display:flex;align-items:center;justify-content:center;gap:.65em;font:inherit;text-align:left;color:white;padding:9px 14px;background:#081d38e8;border:1px solid #8fd8ff55;border-radius:14px;transition:transform .16s,filter .16s,border-color .16s}
+:is(#port,#seasonPanel) button:enabled:hover{transform:translateY(-3px);filter:brightness(1.23);border-color:white}
+:is(#port,#seasonPanel) button:enabled:active{transform:scale(.95)}
+:is(#port,#seasonPanel) header,:is(#port,#seasonPanel) footer,#port section,#port aside>div,:is(#port,#seasonPanel) nav,.xp,.pages,.quest-card,.quest-bonus,.quest-summary{display:flex;align-items:center;gap:1vw}
+:is(#port,#seasonPanel) header{padding:1.8vh var(--pad);background:linear-gradient(#021226f2,#071935bb);border-bottom:1px solid #88d9ff44}
+:is(#port,#seasonPanel) nav{margin:auto}
+#port header button{padding:5px 10px}
+#port nav button,#port #profile,#port #lobbySettings{background:none;border:0}
+#port nav button:first-child,#lobbyCoinShop,#seasonPanel .active{color:var(--gold)}
+.tile{display:block;flex:none;aspect-ratio:1;width:40px;border-radius:10px;background:url(assets/icons.webp) 0 0/400% 400%}
+.tile.crew{background-image:url(assets/crew.webp)}
+.tile.captain{background:url(assets/pirate-captain-avatar.webp) center/cover}
+#face .tile{width:48px;outline:2px solid var(--gold);border-radius:50%}
+#port small,#seasonPanel small{display:block;font:650 13px system-ui;color:#cbecff;margin-top:3px}
+#port #lobbyLevel,#port #bonus{color:var(--gold)}
+#port main{position:relative;display:flex;align-items:center;justify-content:space-between;flex:1;min-height:0;padding:0 var(--pad);isolation:isolate}
+#hero{position:absolute;inset:0 18% -6% 28%;background:none;animation:floatHero 5s ease-in-out infinite;z-index:-1;filter:drop-shadow(0 15px 14px #06142c88)}
+@keyframes floatHero{50%{transform:translateY(-1%) rotate(.65deg)}}
+#port article{animation:enterDeck .55s ease-out}
+#port label{display:inline-block;background:var(--sea);color:#00253d;padding:6px 12px;font-size:clamp(10px,1vw,18px);transform:skew(-7deg);letter-spacing:1px}
+#port h1{font:clamp(36px,min(6.4vw,11vh),130px)/.94 Deck;letter-spacing:-.045em;margin:2vh 0 4vh;transform:skew(-7deg) rotate(-3deg);text-shadow:0 .07em #092445,0 .12em .22em #0006}
+#port em{color:var(--gold);font-style:normal;font-size:.88em}
+#port #legend{border-left:4px solid var(--gold);background:linear-gradient(95deg,#061a36f5,#0d2441db);padding:12px;font-size:clamp(13px,1.35vw,24px)}
+#legend .tile,#lobbyDaily .tile{width:3em}
+#port aside{width:clamp(200px,21vw,370px);animation:enterDeck .7s}
+#port #lobbyPassTeaser{flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:5px;width:100%;height:clamp(145px,30vh,330px);background:linear-gradient(transparent 17%,#071331 88%),url(assets/season-pass-hero.webp) center 23%/cover;border:2px solid #ffdc7e;box-shadow:0 10px 25px #02132c60;font-size:clamp(18px,1.8vw,32px);text-shadow:0 2px 4px #000}
+#port aside #lobbyPassTeaser small{color:#ffe472;letter-spacing:1px;font:12px Deck}
+#lobbyPassTeaserProgress{font:600 13px system-ui}meter{width:100%;height:14px}meter::-webkit-meter-optimum-value{background:#19edce}
+#port aside>div{margin-top:12px}#port aside>div button{flex:1;flex-direction:column;gap:4px;padding:8px}
+#port aside .tile{width:min(7vw,10vh)}
+#port footer{position:relative;justify-content:space-between;padding:2vh var(--pad) 4vh;font-size:clamp(14px,1.4vw,24px);background:linear-gradient(transparent,#03152b)}
+#port footer button{min-height:74px}
+#port [aria-pressed=true]{border:2px solid var(--sea);background:linear-gradient(140deg,#14657d,#063454);box-shadow:0 0 15px #31ffe533}
+#port #lobbyPlay,#seasonPanel #claim:enabled{position:relative;overflow:hidden;color:#351f10;background:linear-gradient(#fff186,#ffc222);border:2px solid #fff290;box-shadow:0 6px #bb6504,0 12px 25px #0006;font:clamp(24px,2.6vw,56px) Deck;min-width:22vw;transform:skew(-6deg)}
+#lobbyPlay:after{content:'';position:absolute;inset:-20% 0;width:15%;background:#fff9;transform:skew(-16deg);animation:sweep 4s infinite}
+@keyframes sweep{0%,65%{left:-25%}100%{left:120%}}
+@keyframes enterDeck{from{opacity:0;transform:translateY(16px)}}
+#seasonPanel{position:fixed;inset:0;z-index:181;background:linear-gradient(130deg,#062c46ed,#071433f8),url(assets/lobby-harbor-bg.webp) center/cover;animation:enterDeck .22s}
+#seasonPanel strong{font:clamp(18px,2vw,34px) Deck}
+#seasonPanel .active{border:2px solid var(--gold);background:#245377}
+#seasonPanel footer,.xp{padding:1.6vh var(--pad);justify-content:space-between;background:#03162da8;font:600 14px system-ui}
+.xp progress{flex:1;min-width:0;accent-color:var(--sea)}
+#seasonBody{flex:1;min-height:0;overflow:auto;padding:2vh var(--pad);touch-action:pan-y}
+.rewards{display:grid;grid-template-columns:1.8fr 1fr;gap:4vw;align-items:center;min-height:100%;max-width:1500px;margin:auto}
+.pages{justify-content:space-between;font-size:clamp(16px,1.7vw,28px);margin-bottom:2vh}
+#seasonPanel button:disabled{opacity:.65}
+.tiers,.faces{display:grid;grid-template-columns:repeat(5,1fr);gap:1vw}
+#seasonPanel .tiers button{position:relative;padding:2px;overflow:hidden;aspect-ratio:1;background:radial-gradient(#2c6486,#031631)}
+.tiers span{position:absolute;bottom:0;left:0;padding:3px 9px;background:#03132deb;border-radius:0 8px 0 0}
+#seasonPanel :is(.tiers,.faces,.preview) :is(.tile,img){width:100%;aspect-ratio:1;object-fit:contain}
+.locked :is(.tile,img){opacity:.63}
+.rewards aside{text-align:center;animation:enterDeck .25s}
+.preview{width:min(23vw,37vh);margin:0 auto 12px}
+.preview .tile{border-radius:9%;box-shadow:0 0 45px #3293ff55}
+.rewards h2{margin:.3em 0;font-weight:400}
+#seasonPanel #claim{margin:14px auto;width:80%;min-width:0;font:19px Deck}
+.pop{animation:rewardPop .6s}
+@keyframes rewardPop{40%{transform:scale(1.13) rotate(-4deg);filter:brightness(1.8)}}
+.faces{grid-template-columns:repeat(auto-fill,minmax(125px,1fr));margin:16px 0}
+#seasonPanel .faces button{flex-direction:column;padding:6px;font-size:14px}
+.quest-card,.quest-summary,.quest-bonus{padding:1em;background:#103356;border-radius:15px;margin-bottom:10px}
+.quest-copy,.quest-bonus div,.quest-summary div{flex:1}
+.quest-card .tile,.quest-bonus .tile{width:60px}
+.quest-meter{margin:6px 0;background:#001e30;border-radius:8px;overflow:hidden}
+.quest-meter i{display:block;background:#52e8cf;height:6px}
+.quest-copy span{font:600 12px system-ui;color:#ffdf7b}
+@media(max-width:1000px){
+#port,#seasonPanel{--pad:2vw;font-size:14px}
+#port header button,#port footer button{padding:6px;gap:5px}
+.tile,#face .tile{width:32px}
+#port footer button{min-height:60px}
+#port small{font-size:11px}
+#port aside{width:22vw}
+#port #lobbyPassTeaser{padding:8px;font-size:16px}
+#port aside #lobbyPassTeaser small{font-size:9px}
+}
+@media(max-height:550px){
+#port header,#seasonPanel header{padding-block:3px}
+#port footer,#seasonPanel footer,.xp{padding-block:7px}
+#port footer{padding-bottom:12px}
+#port footer button{min-height:45px}
+#port #lobbyPassTeaser{height:33vh;min-height:100px;gap:0}
+#port aside>div{margin-top:5px}
+#port aside>div button{font-size:12px;padding:4px}
+#port #legend{padding:6px}
+#seasonPanel footer{display:none}
+#seasonPanel .tiers{max-width:87vh;margin:auto}
+#seasonPanel .pages{margin-bottom:6px}
+#seasonPanel .preview{width:30vh}
+.rewards h2{font-size:17px}
+}
+@media(max-width:760px){
+#port nav button{flex-direction:column;font-size:11px;padding:2px}
+#port header button{padding:2px}
+#port footer button .tile{display:none}
+#port #legend .tile{width:26px}
+#port #legend{font-size:12px}
+#seasonPanel header strong{display:none}
+#seasonPanel header button{padding:7px;font-size:13px}
+}
+@media(max-width:600px) and (orientation:portrait){
+#port{--pad:4vw;min-height:570px}
+#port header{flex-wrap:wrap;justify-content:space-between;padding-block:9px}
+#port nav{order:5;width:100%;justify-content:space-between;padding-top:6px}
+#port nav button{width:23%;font-size:12px}
+#port #lobbyCoinShop{margin-left:auto;margin-right:8px}
+#port main{align-items:flex-start;background:linear-gradient(#06183999,transparent 35%)}
+#port h1{font-size:9.5vw;margin:12px 0 17px}
+#port label{font-size:8px;letter-spacing:.3px;padding:4px}
+#port article{margin-top:3vh}
+#port #legend{max-width:45vw;font-size:13px}
+#port #legend .tile{display:none}
+#hero{inset:3% -17% 12% 28%}
+#port aside{position:absolute;bottom:0;left:4vw;right:4vw;width:auto;display:flex;gap:6px}
+#port #lobbyPassTeaser{width:60%;height:78px;min-height:0;gap:1px;background-position:50% 36%}
+#port aside>div{margin:0;flex:1}
+#port aside>div button{font-size:12px;padding:5px}
+#port aside .tile{width:42px}
+#port footer{flex-wrap:wrap;gap:9px;padding:10px 4vw 17px}
+#port footer section{order:-1;width:100%;gap:8px}
+#port section button{flex:1;min-height:48px}
+#port footer #lobbyDaily .tile{display:block;width:32px}
+#port #lobbyPlay{flex:1}
+#seasonPanel .rewards{display:flex;flex-direction:column-reverse;justify-content:center;gap:18px}
+.rewards section{width:100%}
+.rewards aside{display:flex;align-items:center;gap:12px;width:100%}
+.rewards aside>div:last-child{flex:1}
+.preview{width:40vw}
+.rewards h2{font-size:18px}
+#seasonPanel .tiers span{font-size:12px;padding:3px}
+#seasonPanel footer,.xp{font-size:11px}
+.quest-card,.quest-bonus,.quest-summary{padding:9px;gap:7px;font-size:12px}
+.quest-card .tile,.quest-bonus .tile{width:32px}
+#seasonPanel .quest-card button,#seasonPanel .quest-bonus button{padding:7px;font-size:10px;max-width:80px;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){#port *,#port :after,#seasonPanel *{animation:none!important;transition:none!important}}
+#seasonPanel [hidden],body:has(#start:not(.hide)) .toPort{display:none!important}
+#hero{inset:3% 18% -2% 28%}
+.tile.relic{background-image:url(assets/relic.webp)}
+#shop .card,#win .card,#lose .card,.lobby-info-overlay section{max-height:90dvh;overflow:auto;touch-action:pan-y;box-sizing:border-box}
+.toPort{font:16px Deck;margin:8px;padding:9px 16px}
+#shop .shr div{flex:1}
+#shop .shr:nth-child(1) i{filter:grayscale(1)}
+#shop .shr:nth-child(2) i{filter:hue-rotate(150deg)}
+#shop .shr:nth-child(3) i{filter:hue-rotate(-45deg)}
+#hint,#msg{background:#031834cc;white-space:normal;text-align:center;border-radius:12px;padding:.55em .9em;width:max-content;max-width:60vw;font:clamp(12px,1.45vw,22px) Deck;text-shadow:0 2px #001532}
+#hint:empty{display:none}
+.pill,.tb{background:#051b35e8;color:white;border:1px solid #69cefd88;font:clamp(12px,1.25vw,18px) Deck}
+.pill{display:flex;align-items:center;gap:6px}
+#cn:before,#ch:before{content:'';width:24px;height:24px;background:url(assets/icons.webp) 0 0/400% 400%;border-radius:50%}
+#ch:before{background-position:33.333% 0;border-radius:5px}
+#mm{border-color:#ffe582}
+#mm.big{z-index:18}
+
+#hint{bottom:30%}
+.sl .tile,.sl img{max-width:90%;max-height:90%}
+@media(max-height:550px),(max-width:720px){
+#mm:not(.big){width:80px;height:80px;top:46px}
+#inv,#bpc,#mats,#ammo{transform:scale(.65);transform-origin:bottom right}
+#bpc{bottom:60px}#mats{bottom:100px}#ammo{bottom:135px}
+#hp{width:115px;height:16px}#hpt{font-size:12px;line-height:16px}
+.pill{padding:3px 6px;font:11px Deck}
+#cn:before,#ch:before{width:18px;height:18px}
+.hud{gap:3px;flex-wrap:wrap}
+#hint{max-width:46vw;bottom:26%}
+#shop .shr i{width:28px}
+#shop .shr button{font-size:12px;padding:6px}
+#shop .shr{gap:5px;font-size:13px}
+}
+@media(pointer:coarse){
+#inv,#bpc,#mats,#ammo{transform:scale(.68);transform-origin:top right;bottom:auto;top:45px}
+#bpc{top:91px}#mats{top:136px}#ammo{top:92px}
+#hp{left:10px;top:140px;width:90px}
+#mm:not(.big){width:76px;height:76px;top:52px}
+#joy{transform:scale(.78);transform-origin:bottom left;left:14px;bottom:16px}
+.tb{width:54px;height:54px;font:11px Deck}
+#bj,#bs,#bh,#ba,#bb,#bp{right:10px;bottom:15px}
+#bs{right:72px}#bh{bottom:76px}#ba{bottom:76px;right:72px}
+#bb{right:134px}#bp{right:134px;bottom:76px}
+#hint{bottom:40%;max-width:50vw}
+}
+@media(max-width:600px) and (orientation:portrait){
+#hero{inset:4% -16% 16% 29%}
+#port main{overflow:hidden}
+#port{overflow:auto;touch-action:pan-y}
+#seasonPanel header>.tile{display:none}
+#seasonPanel .rewards aside h2{font-size:16px}
+}
+
+#mm.big{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%)}
+#port #lobbyPlay:hover{transform:skew(-6deg) translateY(-3px);filter:brightness(1.1)}
+#port #lobbyPlay:active{transform:skew(-6deg) scale(.95)}
+#shop .shr{font-family:system-ui}
+#celeb .coin{background:url(assets/icons.webp) 0 0/400% 400%}
+#celeb .coin svg{opacity:0}
+#celeb .ttl{font-family:Deck;font-weight:400;font-size:clamp(22px,6vw,78px)}
+#shop .card *{touch-action:pan-y}
+#shop .card{overscroll-behavior:contain}
+@media(max-height:500px){
+#shop .card{padding:10px 15px!important}
+#shop .shr{margin:3px 0!important;padding:5px!important}
+#shop .card h1{font-size:18px!important;margin:0}
+#shop .shr button,#shop .card>button{padding:5px 10px!important;font-size:13px!important}
+}
+#port #lobbySettings .tile{border-radius:50%}
+#bp{background:#09203f url(assets/icons.webp) 100% 33.333%/400% 400%;color:transparent}
+#port #lobbyPassTeaser meter{accent-color:#52eddb}
+@media(max-width:370px){#seasonPanel header button{padding:6px 4px;font-size:12px}#port #lobbyPlay{font-size:19px}#port #lobbyDaily{font-size:12px}}

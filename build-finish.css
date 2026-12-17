@@ -1,0 +1,21 @@
+#mats{z-index:16;gap:5px;align-items:stretch}
+#mats .materialChoice{appearance:none;display:grid;grid-template-columns:auto auto;align-items:center;gap:1px 6px;border:1px solid #79a9c4a6;border-radius:7px;background:#14283bd9;color:#fff;padding:4px 8px;font:700 13px system-ui;cursor:pointer;min-width:65px;text-shadow:0 1px 2px #14283b}
+#mats .materialChoice b{font-size:16px;grid-row:span 2}
+#mats .materialChoice small{font:600 10px system-ui;color:#bdd8e9}
+#mats .materialChoice.on{border-color:#ffe28a;background:#28567c;box-shadow:0 0 0 2px #ffe28a}
+#mats .materialChoice:focus-visible{outline:2px solid #fff}
+.sl.on::after{content:attr(data-name);position:absolute;bottom:calc(100% + 9px);right:0;width:max-content;max-width:180px;padding:4px 8px;border-radius:5px;background:#14283be8;border:1px solid #91cde8;color:white;font:700 12px system-ui;pointer-events:none;text-shadow:0 1px 2px #000}
+body.build-mode .sl.on::after{display:none}
+#lootFeed{position:fixed;right:14px;top:18%;z-index:24;display:flex;flex-direction:column;align-items:flex-end;gap:6px;pointer-events:none;max-width:min(290px,42vw);font-family:system-ui,sans-serif}
+#lootFeed .lootNotice{display:flex;align-items:center;gap:9px;min-width:170px;max-width:100%;padding:6px 10px;background:linear-gradient(100deg,#142536f2,#203e55df);border:1px solid #ffffff36;border-left:4px solid var(--loot-color);border-radius:8px;box-shadow:0 3px 12px #10243466;color:white;animation:lootIn .18s ease-out}
+#lootFeed .lootArt{display:grid;place-items:center;width:34px;height:34px;flex:none;font-size:23px;background:#ffffff13;border-radius:5px}
+#lootFeed .lootArt img{width:100%;height:100%;object-fit:contain}
+#lootFeed .lootText{display:grid;gap:1px;min-width:0}
+#lootFeed small{font-size:9px;font-weight:800;letter-spacing:.08em;color:var(--loot-color)}
+#lootFeed strong{font-size:14px;line-height:1.15;overflow-wrap:anywhere}
+#lootFeed b{font-size:14px;margin-left:auto;color:var(--loot-color)}
+@keyframes lootIn{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:translateX(0)}}
+@media(max-width:650px){#mats{gap:3px}#mats .materialChoice{min-width:0;padding:3px 5px;gap:1px 3px;font-size:11px}#mats .materialChoice b{font-size:13px}#mats .materialChoice small{font-size:9px}#lootFeed{right:6px;top:23%;max-width:48vw}#lootFeed .lootNotice{min-width:0;padding:4px 6px;gap:5px}#lootFeed .lootArt{width:24px;height:24px}#lootFeed strong{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#lootFeed .lootNotice{animation:none}}
+
+#mats .materialChoice .materialCount{font:800 15px system-ui;color:#fff;line-height:1.1}

@@ -1,0 +1,181 @@
+.axe{display:block;width:40px;aspect-ratio:1;flex:none;border-radius:9px;background:url(assets/picks.webp) 0 0/400% 400%}
+#bp{background-image:url(assets/picks.webp);background-position:0 0}
+#shop{padding:0;background:linear-gradient(120deg,#071a30fa,#113f51fa),url(assets/lobby-harbor-bg.webp) center/cover!important}
+#shop .card{border:0;border-radius:0;box-shadow:none;background:none;width:min(1250px,100%);height:100dvh;max-height:none;max-width:none;display:grid;grid-template-columns:1fr auto auto;gap:10px;grid-template-rows:auto minmax(0,1fr);padding:3vh 3vw!important;overflow:hidden}
+#shop #sht{font:clamp(20px,2.6vw,38px) Deck;display:flex;align-items:center;gap:12px;margin:0;text-shadow:none}
+#sht small,#sht span{font:clamp(12px,1.3vw,20px) Deck;color:white}
+#sht span{margin-left:auto;color:#ffe354}
+#shop #shx,#shop .toPort{font:14px Deck;color:white;background:#0d233b;border:1px solid #88b8cf66;padding:7px 12px;margin:0;grid-row:1;border-radius:10px}
+#shop #shx{grid-column:3}
+#shop .toPort{grid-column:2}
+#shop #shl{grid-column:1/-1;grid-row:2;margin:0;display:grid;grid-template-columns:1.55fr 1fr;gap:3vw;min-height:0}
+#catalog{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;align-content:start;overflow:auto;scrollbar-width:thin;touch-action:pan-y;padding:4px}
+#catalog button{background:#0c2341;border:1px solid #68aaca55;border-radius:15px;padding:5px;color:white;display:flex;flex-direction:column;align-items:center;gap:3px;font:clamp(12px,1.2vw,17px) Deck;transition:.16s}
+#catalog .axe{width:min(100%,max(75px,calc(22vh - 65px)))}
+#catalog button small{font:600 12px system-ui;color:#ffda6e}
+#catalog button.inspected{outline:2px solid #ffe363;background:#205269}
+#catalog button:hover{border-color:#ffdc67;transform:translateY(-2px)}
+#shl aside{text-align:center;font:16px system-ui;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#e2f2ff}
+#shl h2{font:clamp(21px,2.2vw,36px) Deck;color:white;margin:10px 0}
+#shl small{color:#8bdcd8}
+#shop #model3d,#shop #model3d canvas{touch-action:none;cursor:grab}
+#model3d{width:min(100%,48vh);aspect-ratio:1;background:radial-gradient(#25728b99,transparent 70%)}
+#model3d canvas,#model3d .axe{width:100%}
+#buyPick{font:clamp(16px,1.7vw,24px) Deck;background:#ffdc55;border:0;margin-top:14px;min-width:80%;padding:12px}
+#buyPick:disabled{background:#2f5667;color:#cfe9ee}
+#route{position:fixed;top:223px;left:12px;background:#041e38e6;border-radius:9px;border-left:3px solid #ffcd3a;color:white;font:13px Deck;padding:9px;pointer-events:none}
+#route b{display:block;color:#ffdc68;font-weight:400}#route span{display:block;font:600 12px system-ui;margin-top:4px}
+#bpc.off{display:flex!important}#bpc.off div{opacity:.92}#bpc.off div:not(.q){box-shadow:none}
+#seasonPanel .preview{width:min(20vw,31vh)}.power{margin:6px auto;font:600 15px system-ui;max-width:340px;color:#c9f1ff}
+#seasonPanel #takeAll{padding:5px 10px;color:#ffdc63}
+#seasonPanel .gearList button{justify-content:flex-start;text-align:center}
+#seasonPanel .gearList button .tile{width:64px}
+#seasonPanel .gearList small{font-size:12px}
+@media(pointer:coarse),(max-height:550px),(max-width:740px){
+#route{top:168px;max-width:145px;font-size:11px;padding:5px}
+#route span{font-size:10px}
+#shop #sht{font-size:19px}
+#catalog button{font-size:11px}
+#catalog button small{font-size:10px}
+#shl aside{font-size:13px}
+#shl h2{margin:4px 0}
+#shl #buyPick{margin-top:7px;padding:7px}
+#port .axe{width:32px}
+#seasonPanel .preview{width:25vh;margin-bottom:5px}
+#seasonPanel .power{font-size:12px;margin:3px 0}
+#seasonPanel #claim{margin-top:5px;font-size:15px;padding:7px}
+.sl .axe{max-width:95%}
+}
+@media(pointer:coarse){
+#ammo{top:161px;right:10px}
+#inv,#bpc,#mats{right:7px}
+#bpc{top:91px}
+}
+@media(max-height:550px){
+#shop .card{gap:6px;padding:7px 12px!important}
+#shop #shl{gap:8px}
+#catalog{gap:6px}
+#catalog button{padding:3px}
+#catalog .axe{width:min(100%,19vh)}
+#model3d{width:36vh}
+#seasonPanel .preview{width:21vh}
+#seasonPanel #claim{margin-bottom:5px}
+#seasonPanel .rewards h2{margin:0;font-size:15px}
+#seasonPanel small{font-size:10px}
+#route{top:130px}
+#hp{top:auto;bottom:12px}
+}
+@media(max-height:550px) and (pointer:coarse){#hp{top:132px;bottom:auto}#route{top:156px}#hint{bottom:45%}}
+@media(max-width:610px) and (orientation:portrait){
+#shop #shl{grid-template-columns:100%;grid-template-rows:auto minmax(0,1fr);gap:8px}
+#shop .card{padding:10px!important;gap:6px}
+#shl aside{grid-row:1;flex-direction:row;min-height:140px}
+#model3d{width:39vw;flex:none}
+#catalog{gap:6px;grid-template-columns:repeat(3,minmax(0,1fr))}
+#catalog .axe{width:80%}
+#shop #sht{font-size:16px;gap:5px}
+#sht small{display:none}
+#shop #shx,#shop .toPort{padding:6px;font-size:11px}
+#seasonPanel .preview{width:34vw}
+#seasonPanel #takeAll{font-size:10px;padding:4px}
+#seasonPanel .xp progress{width:12%}
+#inv,#bpc,#mats{transform:scale(.63)}
+#route{top:178px}
+}
+#win,#lose{z-index:95}
+#bpc.off .on{transform:none}
+#seasonPanel .tiers span{font-size:clamp(10px,1.1vw,16px);padding:3px 5px}
+#model3d{touch-action:none!important}
+#catalog button:focus-visible{outline-offset:-3px}
+@media(max-width:390px){
+#bpc,#inv,#mats{transform:scale(.61)}
+#bpc{top:88px}
+#port nav button{font-size:11px}
+}
+@media(max-width:360px){#bpc,#inv,#mats{transform:scale(.55)}#mm:not(.big){width:61px;height:61px}}
+
+/* Two rewards share a level and one claim. */
+#seasonPanel{background:linear-gradient(125deg,#061849ee,#151253ed),url(assets/lobby-harbor-bg.webp) center/cover}
+#seasonPanel header{padding:1.3vh 3vw;background:linear-gradient(115deg,#103776,#162655)}
+#seasonPanel header .active{background:linear-gradient(#ffbc36,#f47b12);border-color:#ffdc65;color:#24173d;box-shadow:0 3px #873421}
+#seasonPanel .xp{background:#0a1743;padding:1.15vh 4vw;gap:12px}
+#seasonPanel .xp progress{height:18px;accent-color:#53f4ce}
+#seasonPanel #lv{color:#ffe16a}
+#seasonPanel.showPath #seasonBody{padding:0;overflow:auto;touch-action:auto}
+#track{height:100%;min-height:355px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;--bridge:48px;--unit:clamp(135px,min(15vw,24vh),232px)}
+.guide{display:flex;align-items:center;gap:14px;padding:9px 3vw;background:#142e64;font:650 clamp(12px,1.1vw,18px) system-ui}
+.guide b{color:#5effd9}
+#seasonPanel .guide button{padding:3px 12px;font:24px/1.1 Deck;border-radius:9px}
+#seasonPanel .guide #current{margin-left:auto;font-size:14px;padding:7px 12px}
+.lanes{display:flex;min-height:0;background:linear-gradient(#2934a800,#29146644),linear-gradient(170deg,#1976c5,#3830b4 48%,#431897 51%,#23115c)}
+.rail{flex:none;display:grid;grid-template-rows:1.12fr var(--bridge) 1fr;width:clamp(96px,11vw,200px);color:white;background:linear-gradient(#4d28ab,#351971);text-align:center;font:clamp(13px,1.3vw,22px) Deck;box-shadow:5px 0 16px #04062b77;z-index:1}
+.rail span{display:grid;align-content:center;justify-items:center;gap:7px}
+.rail .tile{width:clamp(34px,7vh,81px);border:2px solid #ffcf51}
+.rail b{align-self:center;background:#100f44;font:clamp(12px,1.15vw,18px) Deck;padding:6px;color:#fadc73}
+#roll{position:relative;min-width:0;display:flex;flex:1;overflow-x:auto;overflow-y:hidden;touch-action:pan-x pan-y;overscroll-behavior-x:contain;scrollbar-width:none}
+#roll::-webkit-scrollbar{display:none}
+#seasonPanel #roll button.prize{flex:none;display:grid;grid-template-rows:minmax(0,1.12fr) var(--bridge) minmax(0,1fr);justify-content:stretch;justify-items:center;align-items:stretch;gap:0;position:relative;background:none;border:0;padding:1.5vh 0;border-radius:0;width:var(--unit);transform:none;color:white}
+.loot{width:88%;min-height:0;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border-radius:14px;padding:6px;background:linear-gradient(165deg,#49dfff,#1071bc 70%,#0555a6);box-shadow:0 4px #091645,inset 0 2px #c5f7ffb0;border:2px solid #081b68;text-shadow:0 2px 2px #001235}
+.low{background:linear-gradient(165deg,#9f7aff,#6542ce 68%,#30279b);width:78%}
+#roll .loot .tile,#roll .loot img{width:auto;height:auto;flex:0 1 auto;max-height:calc(100% - 25px);max-width:92%;aspect-ratio:1;min-height:0;object-fit:contain;border-radius:10px}
+#roll .loot .tile{height:100%;width:auto}
+.lootName{font:clamp(11px,1.05vw,17px)/1.1 Deck;flex:none;max-width:100%;text-align:center}
+.line{display:grid;place-items:center;width:100%;position:relative}
+.line:before{content:"";position:absolute;left:0;right:0;background:#111041;height:12px;box-shadow:0 2px 0 #6e74ce}
+.line b{display:grid;place-items:center;z-index:1;width:36px;aspect-ratio:1;border:3px solid #17113f;border-radius:50%;background:#252458;font:17px Deck}
+.prize:not(.future) .line:before,.prize:not(.future) .line b{background:#ffbd27;color:#201739}
+.prize.here .line b{outline:3px solid white}
+.prize.future .loot{filter:saturate(.68);background-color:#343479}
+.prize.future .tile,.prize.future img{opacity:.72}
+.prize[aria-pressed=true] .loot{border-color:#fffaa9;box-shadow:0 0 0 2px #ffb800,0 6px #150e4c;filter:none}
+.badge{position:absolute;display:grid;place-items:center;left:-6px;top:-5px;width:26px;height:26px;border-radius:50%;border:2px solid #eafaff;background:#14184c;font:15px Deck;color:white}
+.ready .badge{background:#ffbc19;color:#182149}.taken .badge{background:#007d68}
+.padlock{width:11px;height:8px;background:white;border-radius:2px;position:relative;top:2px}
+.padlock:before{content:'';width:5px;height:6px;border:2px solid white;position:absolute;border-radius:6px;left:1px;top:-6px}
+#detail{display:flex;gap:1.5vw;align-items:center;padding:1.65vh 4vw;background:linear-gradient(90deg,#0c2052,#14276a);font:600 clamp(13px,1.15vw,18px) system-ui}
+#detail>.tile{width:clamp(52px,10vh,110px)}
+#detail .text{flex:1}
+#detail h2{font:clamp(19px,1.8vw,34px) Deck;margin:3px 0}
+#detail small{color:#71f3dc;margin:0;font:12px Deck}
+.plus{color:#ffe37b}
+#seasonPanel #detail #claim{width:auto;min-width:19vw;margin:0;padding:14px 20px;text-align:center;flex:none;font:clamp(16px,1.6vw,26px) Deck}
+#detail.celebrating>#tryItem{animation:rewardPop .55s}
+@media(max-height:560px){
+#seasonPanel header{padding:3px 2vw}
+#seasonPanel .xp{padding:4px 3vw;font-size:12px}
+#seasonPanel .guide{padding:3px 2vw;gap:6px}
+#seasonPanel .guide button,#seasonPanel .guide #current{padding:4px 10px;font-size:14px}
+#seasonPanel header button{padding:6px 10px}
+#track{--bridge:32px;--unit:clamp(100px,14vw,150px);min-height:263px}
+.line b{width:26px;font-size:13px}
+.loot{border-radius:9px;gap:2px;padding:3px}
+#roll .loot .tile,#roll .loot img{max-height:calc(100% - 22px)}
+.lootName{font-size:10px}
+#detail{padding:6px 3vw;font-size:11px}
+#detail small{font-size:10px}#detail h2{font-size:16px;margin:0}
+#seasonPanel #detail #claim{font-size:15px;padding:9px 13px}
+.rail{width:80px;font-size:11px}.rail .tile{width:29px}.rail span{gap:2px}
+.badge{height:21px;width:21px;font-size:12px}
+}
+@media(max-width:620px) and (orientation:portrait){
+#seasonPanel header strong,#seasonPanel header>.tile{display:none}
+#seasonPanel header button{padding:8px 6px;font-size:12px}
+#seasonPanel .xp{font-size:11px;gap:6px}
+#seasonPanel .guide{gap:5px;font-size:11px;padding:8px}
+#seasonPanel .guide #current{padding:6px;font-size:11px;white-space:nowrap}
+#seasonPanel .guide button{padding:5px 9px}
+#track{--unit:clamp(110px,33vw,155px);--bridge:42px}
+.rail{width:65px;font-size:11px}.rail b{font-size:10px}
+#detail{display:grid;grid-template-columns:52px 1fr;gap:9px;font-size:12px}
+#seasonPanel #detail #claim{grid-column:1/-1;padding:9px;width:100%}
+#detail>.tile{width:52px}
+#seasonPanel .xp progress{min-width:30px}
+#roll .loot .tile{height:auto;width:100%}
+#seasonPanel footer{font-size:10px}
+}
+#track{grid-template-columns:minmax(0,1fr)}
+.lanes{min-width:0}
+#seasonPanel.showPath #seasonBody{overflow-x:hidden}
+#roll .loot{container-type:size}
+#roll .loot .tile,#roll .loot img{flex:none;width:min(95cqw,calc(100cqh - 25px));height:min(95cqw,calc(100cqh - 25px))}
+@media(max-height:560px){#roll .loot .tile,#roll .loot img{width:min(94cqw,calc(100cqh - 18px));height:min(94cqw,calc(100cqh - 18px))}}

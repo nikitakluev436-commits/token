@@ -1,0 +1,4 @@
+#damageBearing{position:fixed;left:50%;top:50%;width:min(38vmin,340px);height:min(38vmin,340px);pointer-events:none;z-index:45;opacity:0;transform:translate(-50%,-50%) rotate(var(--bearing,0deg))}
+#damageBearing i{position:absolute;top:0;left:50%;width:38%;height:9%;transform:translateX(-50%);background:linear-gradient(0deg,#ff4d46aa,#ffe0a5);clip-path:polygon(0 0,100% 0,83% 70%,50% 100%,17% 70%);filter:drop-shadow(0 0 5px #f33)}
+#damageBearing.flash{animation:bearingFlash .8s ease-out both}
+@keyframes bearingFlash{0%,30%{opacity:1}100%{opacity:0}}
