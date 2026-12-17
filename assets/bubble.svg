@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs><radialGradient id="sea" cx=".4" cy=".32" r=".68"><stop stop-color="#c6ffff"/><stop offset=".44" stop-color="#1ee3ff"/><stop offset=".81" stop-color="#6350ef"/><stop offset="1" stop-color="#fb93f7"/></radialGradient></defs>
+<g stroke="#15133e" stroke-width="4" fill="url(#sea)"><circle cx="55" cy="68" r="46"/><circle cx="99" cy="26" r="15"/><circle cx="28" cy="13" r="9"/></g>
+<path stroke="#fff" fill="none" stroke-width="6" stroke-linecap="round" d="M21 62Q24 43 43 37M95 23L98 21M82 87L78 91"/>
+<path stroke="#512778" stroke-linejoin="round" stroke-width="4" fill="#fffabe" d="M55 38L83 71L65 67V92H45V67L28 71Z"/></svg>

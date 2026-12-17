@@ -1,0 +1,218 @@
+﻿Музыка матча — music.mp3. Громкость настраивается в порту. Для машины достаточно шести файлов. car_engine_loop.mp3 и car_drift_loop.mp3 звучат циклично. car_door.mp3 отвечает за вход и выход, car_boost.mp3 за ускорение, car_hit_tree.mp3 за удар о дерево или деревянную стену, car_crash.mp3 за столкновение, столб и приземление. Кусты и вода используют bush_break.mp3 и water_enter.mp3. Старые отдельные файлы из каталога работают как запасные, если нет общего файла.
+
+TOKEN SIMULATOR  /  ЗВУКИ
+
+В сборке 39 новых необязательных звуков и 22 уже подключённых. Добавляй любые по одному.
+Скопируй английский промпт в генератор звуков. Длительность примерная. Для файлов с окончанием _loop.mp3 включи бесшовный цикл в генераторе или склей края перед экспортом.
+Экспортируй настоящий MP3, например 44,1 кГц и 192 кбит/с. Переименование WAV в MP3 не меняет формат. Убери тишину в начале. Не добавляй .mp3 дважды.
+Положи файл прямо в папку sfx рядом с coin.mp3. Соблюдай регистр и подчёркивания. После замены нажми Ctrl+F5 на странице игры. Код менять не нужно.
+Для стереопозиционирования запусти игру через локальный сервер по инструкции README_RU.md. При открытии через file:// у новых звуков мира остаётся затухание по расстоянию без стереопанорамы.
+Отсутствующий новый файл даёт старый эффект или тишину. В журнале локального сервера при этом возможен ответ 404. Для возврата к старому эффекту удали новый файл и перезагрузи страницу. Перед заменой уже имеющегося звука сохрани его копию.
+Проверка тарана. Добавь car_hit_tree.mp3 и tree_land.mp3, затем сбей дерево машиной. Первый звук сработает при контакте, второй при падении. Обычное дерево требует скорости около 17 км/ч. Удар в валун использует car_crash.mp3.
+
+
+ТАРАН И РАЗРУШЕНИЯ
+
+car_hit_tree.mp3  •  Удар машины о дерево  •  0,85 с  •  Разовый
+One-shot game cue, 0.85 seconds. A speeding off-road car strikes a palm trunk. Immediate low bumper thud layered with a sharp fibrous timber crack, a few dry splinters scattering. End before the crown lands. No engine bed. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+tree_land.mp3  •  Дерево падает на землю  •  1,15 с  •  Разовый
+One-shot game cue, 1.15 seconds. A heavy felled tree lands on soil, broad leafy slap and woody low thump together, branches bounce once and leaves settle. No initial trunk crack. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+car_hit_bush.mp3  •  Машина сносит куст  •  0,42 с  •  Разовый
+One-shot game cue, 0.42 seconds. Fast brush of foliage across a metal hood, two tiny twig snaps, soft papery leaf flutter, light and repeatable. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+car_hit_post.mp3  •  Снос фонаря или светофора  •  0,95 с  •  Разовый
+One-shot game cue, 0.95 seconds. Car bumper shears a thin hollow metal streetlight at the base. Sharp metallic clunk, bending ping, pole rattles against pavement half a second later. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+car_hit_wall.mp3  •  Таран деревянной стены  •  0,8 с  •  Разовый
+One-shot game cue, 0.8 seconds. A car bursts through a thin barricade of wooden planks. Heavy punch, several boards splitting in rapid succession, nails ping and fragments clatter. No explosion. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+car_crash.mp3  •  Столкновение с прочным препятствием  •  0,55 с  •  Разовый
+One-shot game cue, 0.55 seconds. Solid vehicle bumper hitting an immovable obstacle, compressed bass impact, short metal flex and suspension rebound. No debris, no shattering. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+tree_snap.mp3  •  Дерево сломано киркой  •  0,75 с  •  Разовый
+One-shot game cue, 0.75 seconds. Last fibers of a standing tree tearing under tension, woody splitting crack with a short rising creak, no impact on the ground. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+bush_break.mp3  •  Куст сломан вручную  •  0,35 с  •  Разовый
+One-shot game cue, 0.35 seconds. Dry brush breaking at the base, crisp little stick snaps and a soft shower of leaves. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+
+МАШИНА
+
+car_enter.mp3  •  Посадка в машину  •  0,85 с  •  Разовый
+One-shot game cue, 0.85 seconds. Sport car door latch, tight door slam, short ignition catch ending immediately as the engine starts. No sustained motor. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+car_exit.mp3  •  Выход из машины  •  0,55 с  •  Разовый
+One-shot game cue, 0.55 seconds. Interior car handle clicks, padded door closes with a confident low thunk and a tiny lock tick. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+car_engine_loop.mp3  •  Мотор машины игрока  •  5 с  •  Цикл
+Seamless loop, 5 seconds. Sporty rally car engine held at steady medium RPM under load, rounded exhaust pulses, mild bright mechanical whine, stable pitch for dynamic playback. No gear changes or rev sweeps. Constant texture, no intro, no outro, no fades, match start to end. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+car_boost.mp3  •  Начало разгона с Shift и газом  •  0,74 с  •  Разовый
+One-shot game cue, 0.74 seconds. Turbo spools up rapidly, tight high whistle opens into a compressed air whoosh and a tiny pressure release. No sustained engine. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+car_drift_loop.mp3  •  Занос с пробелом на сухой дороге  •  3 с  •  Цикл
+Seamless loop, 3 seconds. Rubber tires sliding sideways on dry asphalt, grainy tire scrub with a restrained squeal, even level, no piercing highs or motor. Constant texture, no intro, no outro, no fades, match start to end. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+car_land.mp3  •  Приземление машины после прыжка  •  0,52 с  •  Разовый
+One-shot game cue, 0.52 seconds. Four rally tires hit a dirt road in two close pairs, deep rubber thump, suspension compresses and rebounds once. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+car_splash.mp3  •  Въезд в воду на скорости  •  0,85 с  •  Разовый
+One-shot game cue, 0.85 seconds. Fast vehicle wheels plunge into a shallow stream, sudden broad splash and fine spray sweeping past, no motor. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+
+КАТЕР И ВОДА
+
+boat_enter.mp3  •  Посадка в катер  •  0,75 с  •  Разовый
+One-shot game cue, 0.75 seconds. One quick boot step on a hollow fiberglass deck, a small rope clink and a sharp marine starter catching. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+boat_exit.mp3  •  Выход из катера  •  0,58 с  •  Разовый
+One-shot game cue, 0.58 seconds. Weight lifts off a boat deck, hollow foot tap, subtle hull creak and water slosh. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+boat_engine_loop.mp3  •  Двигатель катера игрока  •  5 с  •  Цикл
+Seamless loop, 5 seconds. Twin outboard motors running at steady cruising RPM, smooth buzzing mechanical resonance and soft underwater bass, stable tone. No waves or throttle changes. Constant texture, no intro, no outro, no fades, match start to end. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+boat_wake_loop.mp3  •  Кильватерный след на ходу  •  4 с  •  Цикл
+Seamless loop, 4 seconds. Continuous planing speedboat wake, bright aerated water hissing and bubbling evenly behind the stern, no distinct splashes or engine. Constant texture, no intro, no outro, no fades, match start to end. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+water_enter.mp3  •  Начало плавания  •  0,72 с  •  Разовый
+One-shot game cue, 0.72 seconds. A swimmer slips into clean tropical water, medium splash followed by a handful of clear close bubbles. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+swim_loop.mp3  •  Плавание при движении  •  3,2 с  •  Цикл
+Seamless loop, 3.2 seconds. Two evenly spaced swimming strokes in calm seawater, gentle hand scoops, ripples and small bubbles, steady rhythm. No breathing. Constant texture, no intro, no outro, no fades, match start to end. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+
+ДВИЖЕНИЕ
+
+slide.mp3  •  Начало подката  •  0,88 с  •  Разовый
+One-shot game cue, 0.88 seconds. Quick knee slide across sandy ground, cloth swish into gritty friction with tiny pebbles rolling away. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+mantle.mp3  •  Подтягивание на препятствие  •  0,58 с  •  Разовый
+One-shot game cue, 0.58 seconds. Gloved hands grip a ledge, short cloth pull, boot scuffs the edge and taps the top. No exertion sounds. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+land_hard.mp3  •  Жёсткое приземление персонажа  •  0,43 с  •  Разовый
+One-shot game cue, 0.43 seconds. Two heavy boot soles land almost together, short bass thump, leather creak and a small buckle rattle. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+glider_fold.mp3  •  Ручное складывание дельтаплана  •  0,34 с  •  Разовый
+One-shot game cue, 0.34 seconds. Glider cloth snaps inward quickly with a spring-loaded metal latch and a short suction swish. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+glider_wind_loop.mp3  •  Полёт с открытым дельтапланом  •  5 с  •  Цикл
+Seamless loop, 5 seconds. Smooth air flowing past stretched sailcloth, subtle canvas flutter, constant soft rushing air with restrained high frequencies. Constant texture, no intro, no outro, no fades, match start to end. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+
+СТРОИТЕЛЬСТВО
+
+build_wall.mp3  •  Установка стены игроком или ботом  •  0,36 с  •  Разовый
+One-shot game cue, 0.36 seconds. Upright building panel snaps into place, two quick construction knocks with a crisp locking click, material neutral. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+build_floor.mp3  •  Установка пола  •  0,32 с  •  Разовый
+One-shot game cue, 0.32 seconds. Flat platform drops into its sockets, broad low slap and two quiet clips locking together. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+build_stairs.mp3  •  Установка лестницы  •  0,45 с  •  Разовый
+One-shot game cue, 0.45 seconds. Six tiny ascending construction clacks in a rapid staircase rhythm, ending with a firm mechanical lock. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+build_roof.mp3  •  Установка крыши  •  0,38 с  •  Разовый
+One-shot game cue, 0.38 seconds. Two angled panels fold upward and meet at the ridge, soft sweep followed by a bright double snap. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+build_trap.mp3  •  Установка батута  •  0,46 с  •  Разовый
+One-shot game cue, 0.46 seconds. A compact jump pad locks onto the ground, short spring tension twang and a ready click. No launch. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+
+ЗАЩИТА
+
+shield_drink.mp3  •  Применение зелья щита  •  0,95 с  •  Разовый
+One-shot game cue, 0.95 seconds. Cork pop, two quick liquid glugs, sparkling blue magical energy rises softly and seals with a glassy ping. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+shield_throw.mp3  •  Бросок сферы щита  •  0,32 с  •  Разовый
+One-shot game cue, 0.32 seconds. Small glass energy orb released from a glove, fast fabric flick, brief airy arc with a faint crystalline whistle. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+shield_dome.mp3  •  Раскрытие защитного купола  •  1,1 с  •  Разовый
+One-shot game cue, 1.1 seconds. Protective bubble expands from a small orb, rounded airy pulse with a clear resonant crystal shimmer settling around it. No blast. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+
+МАТЧ
+
+match_found.mp3  •  Матч найден  •  0,85 с  •  Разовый
+One-shot game cue, 0.85 seconds. Original upbeat nautical matchmaking signal, ship bell hit answered by two rising brass notes and a snappy drum accent. Immediate onset, single event, clean natural tail, no leading silence. No vocals, no crowd, no spoken words.
+
+eliminated.mp3  •  Выбывание вне тройки лидеров  •  1,6 с  •  Разовый
+One-shot game cue, 1.6 seconds. Short descending marimba phrase with a muted low drum and a fading sea breeze, gentle bittersweet arcade elimination cue. Immediate onset, single event, clean natural tail, no leading silence. No vocals, no crowd, no spoken words.
+
+place_1.mp3  •  Первое место  •  3,3 с  •  Разовый
+One-shot game cue, 3.3 seconds. Original pirate championship fanfare, bold ascending brass motif, rolling snare, ship bell and sparkling cymbal finish, triumphant final chord. Immediate onset, single event, clean natural tail, no leading silence. No vocals, no crowd, no spoken words.
+
+place_2.mp3  •  Второе место  •  2,6 с  •  Разовый
+One-shot game cue, 2.6 seconds. Original silver medal stinger, bright trumpet answer to two bell notes, crisp snare flourish, proud warm cadence. Immediate onset, single event, clean natural tail, no leading silence. No vocals, no crowd, no spoken words.
+
+place_3.mp3  •  Третье место  •  2,2 с  •  Разовый
+One-shot game cue, 2.2 seconds. Original bronze medal stinger, lively wooden percussion, short horn phrase and a polished bronze bell ring. Immediate onset, single event, clean natural tail, no leading silence. No vocals, no crowd, no spoken words.
+
+
+УЖЕ В ИГРЕ
+
+blaster.mp3  •  Бластер  •  0,26 с  •  Разовый
+One-shot game cue, 0.26 seconds. Stylized science fiction blaster pulse, crisp electronic attack and a short descending laser chirp. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+shotgun.mp3  •  Конфетти-дробовик  •  0,46 с  •  Разовый
+One-shot game cue, 0.46 seconds. Playful pneumatic confetti cannon, chunky compressed pop with a brief shower of paper flecks. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+sniper.mp3  •  Снайпер-хлопушка  •  0,68 с  •  Разовый
+One-shot game cue, 0.68 seconds. Fictional long-range energy popper, sharp focus click, bright compressed crack and a clean tonal tail. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+rocket.mp3  •  Запуск ракеты  •  0,65 с  •  Разовый
+One-shot game cue, 0.65 seconds. Cartoon firework rocket leaving a tube, hollow pop into a fast sparkling whistle. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+explosion.mp3  •  Взрыв  •  0,95 с  •  Разовый
+One-shot game cue, 0.95 seconds. Colorful arcade explosion, compact bass punch and a cluster of firework crackles. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+build.mp3  •  Базовый звук постройки  •  0,36 с  •  Разовый
+One-shot game cue, 0.36 seconds. Short neutral construction effect with two quick knocks and a clean snap. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+wall_break.mp3  •  Разрушение стены  •  0,65 с  •  Разовый
+One-shot game cue, 0.65 seconds. Small construction panel breaks apart, brief layered cracking and fragments falling. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+pickaxe_hit.mp3  •  Удар кирки  •  0,24 с  •  Разовый
+One-shot game cue, 0.24 seconds. Metal pick strikes a hard surface, dry sharp tick over a compact woody knock. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+chest_open.mp3  •  Открытие сундука  •  0,92 с  •  Разовый
+One-shot game cue, 0.92 seconds. Pirate chest latch clicks open, wooden hinge creak with a short magical sparkle. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+coin.mp3  •  Монета  •  0,28 с  •  Разовый
+One-shot game cue, 0.28 seconds. One bright gold coin ping with a tiny metallic bounce. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+pickup.mp3  •  Подбор предмета  •  0,22 с  •  Разовый
+One-shot game cue, 0.22 seconds. Light upward collection blip with a soft pouch click. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+empty.mp3  •  Нет патронов  •  0,16 с  •  Разовый
+One-shot game cue, 0.16 seconds. Single dry mechanical empty trigger click, restrained and tactile. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+enemy_hit.mp3  •  Попадание  •  0,21 с  •  Разовый
+One-shot game cue, 0.21 seconds. Soft arcade impact confirmation, padded hit and crisp digital tick. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+enemy_die.mp3  •  Выбыл противник  •  0,62 с  •  Разовый
+One-shot game cue, 0.62 seconds. Playful descending digital dissolve with a quick puff of glitter. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+glider_open.mp3  •  Раскрытие дельтаплана  •  0,52 с  •  Разовый
+One-shot game cue, 0.52 seconds. Rapid spring-loaded canopy deployment, sail snaps taut and catches a single gust. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+hurt.mp3  •  Получение урона  •  0,32 с  •  Разовый
+One-shot game cue, 0.32 seconds. Brief muffled impact with a soft low warning pulse, no vocalization. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+jump.mp3  •  Прыжок  •  0,25 с  •  Разовый
+One-shot game cue, 0.25 seconds. Light boot push-off and short upward fabric swish. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+launch_pad.mp3  •  Запуск с батута и катапульты  •  0,56 с  •  Разовый
+One-shot game cue, 0.56 seconds. Bouncy mechanical spring releasing with a quick rising air rush. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+reload.mp3  •  Перезарядка  •  0,7 с  •  Разовый
+One-shot game cue, 0.7 seconds. Two tactile sci-fi power cell clicks and a short charged locking tone. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
+
+reveal.mp3  •  Музыка представления жетона  •  4,62 с  •  Разовый
+One-shot game cue, 4.62 seconds. Original cinematic pirate reward cue, quick drum build, rising strings, bright brass and a shimmering gold chord resolving before the end. Immediate onset, single event, clean natural tail, no leading silence. No vocals, no crowd, no spoken words.
+
+token_found.mp3  •  Жетон найден  •  1,2 с  •  Разовый
+One-shot game cue, 1.2 seconds. Original rare treasure discovery chime, rising golden bell arpeggio ending on a clear high note. Immediate onset, single event, clean natural tail, no leading silence. No vocals, no crowd, no spoken words.
+
+zipline.mp3  •  Трос  •  0,8 с  •  Разовый
+One-shot game cue, 0.8 seconds. Small pulley zipping across a taut cable with a quick metallic glide. Immediate onset, single event, clean natural tail, no leading silence. Dry isolated game SFX, centered mono, no voices, no music, no background ambience or long reverb.
